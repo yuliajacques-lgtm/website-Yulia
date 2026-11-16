@@ -1,35 +1,29 @@
-YULIA JACQUES — MISE À JOUR DU SITE (31 OCTOBRE 2026)
+YULIA JACQUES — COACHING ET MENTORAT EN CONTEXTE INTERNATIONAL
 
-PROBLÈME CORRIGÉ
-Le site public affiche encore l'ancien widget Calendly et la mention "par téléphone".
-Cette version retire Calendly, remplace la réservation par le lien Google Agenda
-et indique clairement Google Meet (30 min) et les langues FR / EN / RU.
+La page d’accueil et la page Accompagnements présentent deux offres
+en français, en anglais et en russe.
 
-LIEN DE RÉSERVATION
-https://calendar.app.google/RwhKF2XNBLoir8R66
+• Coaching professionnel : 6 séances de 60 minutes sur 3 mois, à 900 €.
+  Les exemples abordent le management d’une équipe multiculturelle,
+  la communication interculturelle et les transitions professionnelles.
+• Mentorat de carrière : parcours complet de 5 séances à 800 €
+  (160 € par séance) ou mentorat à la carte à 180 € par séance.
+  Le panier calcule le total
+  et prépare un e-mail avec la sélection à coach@yuliajacques.com.
+• L’appel découverte de 30 minutes via Google Meet est gratuit.
 
-COMMENT PUBLIER SUR GITHUB PAGES
-1. Ouvrez le dépôt GitHub QUI ALIMENTE yuliajacques.com.
-2. Dans Settings > Pages, vérifiez la branche et le répertoire source (racine / ou /docs).
-3. Dans ce répertoire SOURCE, remplacez au minimum "site.js" et "styles.css"
-   par les fichiers présents dans cette archive. Pour mettre tout le site à jour,
-   remplacez également index.html, coaching.html, about.html, contact.html et
-   tarifs.html, et les fichiers à l'intérieur du dossier assets.
-4. NE PAS déposer le fichier ZIP ni le dossier "yulia_jacques_publication_2026_10_31"
-   comme sous-dossier dans le dépôt. Il faut téléverser LE CONTENU du dossier.
-5. Conserver tout fichier CNAME, .nojekyll, et la configuration GitHub Pages.
-6. Cliquez sur "Commit changes"; contrôlez Actions / Pages si nécessaire.
-7. Ouvrez https://yuliajacques.com/contact.html?lang=fr#booking, faites
-   Cmd+Shift+R (Mac) ou ouvrez une fenêtre privée. Vérifiez la disparition
-   du logo Calendly et la présence du bouton "Google Agenda".
-8. Faites une réservation d'essai : le formulaire Google doit demander la langue.
+POUR TESTER SUR VOTRE ORDINATEUR
+Décompressez l’archive, puis ouvrez index.html dans votre navigateur.
+Utilisez le menu pour parcourir les pages et FR / EN / RU pour changer
+de langue. Le lien « Voir les tarifs et modalités » mène au tarif
+du coaching, et le panier se trouve dans la section Mentorat de carrière.
 
-DIAGNOSTIC SI L'ANCIEN MODULE RESTE EN PLACE
-Dans GitHub, ouvrez "site.js" dans le répertoire publié : cherchez "Calendly".
-Il ne doit plus être présent. Cherchez "BOOKING_URL" : il doit contenir
-"https://calendar.app.google/RwhKF2XNBLoir8R66".
-Si c'est correct sur GitHub mais pas sur yuliajacques.com, vérifiez
-Settings > Pages (branche/répertoire), Actions > dernier déploiement,
-puis faites un rafraîchissement forcé de la page.
-
-La génération de ces fichiers ne publie rien automatiquement.
+POUR PUBLIER SUR GITHUB PAGES
+1. Ouvrez le dépôt qui alimente yuliajacques.com.
+2. Dans Settings > Pages, repérez la branche et le répertoire publiés.
+3. Dans ce répertoire, téléversez le contenu décompressé de l’archive
+   pour remplacer les fichiers de même nom. Conservez CNAME, .nojekyll
+   et la configuration GitHub Pages s’ils sont déjà présents.
+4. Cliquez sur Commit changes et vérifiez le déploiement dans Actions.
+5. Ouvrez https://yuliajacques.com/ dans une fenêtre privée. Vérifiez les
+   deux offres, les trois langues et le lien de réservation.

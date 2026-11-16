@@ -45,43 +45,32 @@ const TEXT=
     "aboutPhiloTitle": "Ma façon de travailler",
     "aboutPhilo": "Chaque accompagnement commence par un échange sur votre situation et vos attentes. Nous définissons ensuite un objectif de travail et quelques repères concrets pour suivre votre progression. Au fil des séances, nous prenons le temps d’examiner les situations qui vous préoccupent et les options que vous souhaitez explorer.",
     "aboutTraining": "Formation au coaching professionnel à l’IFOD, en cours. Séances proposées en français, anglais et russe.",
-    "offersK": "Les accompagnements",
-    "offersTitle": "Trois domaines de coaching",
-    "offersIntro": "Que vous dirigiez une équipe, développiez votre propre activité ou traversiez une transition professionnelle, le coaching part de votre situation et des changements que vous souhaitez mettre en œuvre. Voici trois domaines possibles d’accompagnement.",
-    "forWhom": "À qui cela s’adresse",
-    "workOn": "Ce que nous pouvons explorer",
-    "why": "Pourquoi ce sujet est important",
     "stepsK": "Le déroulement",
-    "stepsTitle": "Comment se déroule un accompagnement",
     "steps": [
       [
         "01",
-        "Un premier échange",
-        "Nous échangeons sur votre situation, les difficultés que vous rencontrez et, surtout, ce que vous souhaitez voir changer concrètement. Ce premier rendez-vous permet de comprendre vos attentes, d’évaluer si le coaching est adapté à votre besoin et de vérifier si ma façon de travailler vous convient."
+        "Définir ce qui doit changer",
+        "Nous partons d’une situation vécue et définissons ce que vous souhaitez voir évoluer. Nous convenons de repères concrets pour observer vos progrès."
       ],
       [
         "02",
-        "Des objectifs et des indicateurs de changement",
-        "Nous traduisons votre intention initiale en objectifs précis et définissons les résultats que vous souhaitez atteindre. Ensemble, nous identifions les comportements à faire évoluer et les indicateurs concrets qui permettront de mesurer vos progrès et de constater les changements dans votre quotidien professionnel."
+        "Explorer et mettre en pratique",
+        "Nous examinons vos façons de réagir, les obstacles et les ressources à votre disposition. Entre les séances, vous essayez de nouvelles façons d’agir dans votre travail."
       ],
       [
         "03",
-        "Mettre en œuvre et ancrer le changement",
-        "Comprendre une situation ne suffit pas à la transformer. Notre travail ne s’arrête ni à la prise de conscience ni à la définition d’un plan d’action. Nous explorons ce qui freine le changement, les habitudes qui se répètent et les ressources sur lesquelles vous pouvez vous appuyer pour agir autrement. Entre les séances, vous mettez en pratique de nouvelles façons d’agir. Nous examinons ensuite ce qui évolue, ce qui résiste et ce qui reste à ajuster, avec un objectif : ancrer des changements concrets et durables dans votre vie professionnelle."
+        "Ajuster et consolider",
+        "Nous revenons sur les effets observés, ajustons vos actions et faisons le point sur les pratiques que vous souhaitez installer dans la durée."
       ]
     ],
     "offersCta": "Réserver un appel découverte gratuit",
-    "offersNote": "Un premier appel de 30 minutes est gratuit. Le parcours de coaching comprend six séances individuelles de 60 minutes.",
+    "offersNote": "Un premier échange pour parler de votre situation et identifier l’accompagnement qui vous convient.",
     "pricingSectionK": "Tarifs et modalités",
-    "pricingSectionTitle": "Le format de l’accompagnement",
-    "pricingSectionLead": "Le coaching commence par un appel découverte gratuit. Si nous décidons de travailler ensemble, je propose ensuite un parcours de six séances individuelles.",
     "pricingSectionDiscoveryTitle": "Appel découverte",
     "pricingSectionDiscoveryMeta": "30 minutes · Gratuit · En visioconférence (Google Meet)",
     "pricingSectionDiscoveryBody": "Un premier échange pour faire connaissance, parler de votre situation et répondre à vos questions sur le coaching.",
     "pricingSectionPackTitle": "Parcours de coaching",
-    "pricingSectionPackMeta": "6 séances de 60 minutes",
-    "pricingSectionPackBody": "Chaque séance est personnalisée en fonction de vos objectifs. Après chaque rencontre, vous recevez un compte rendu avec les points clés et la suite de l’accompagnement. Les séances sont proposées à distance ou en présentiel.",
-    "pricingSectionPrice": "Tarif communiqué sur demande",
+    "pricingSectionPackBody": "Après chaque séance, vous recevez un compte rendu des points clés et des prochaines étapes. Les séances se déroulent à distance ou en présentiel.",
     "linkedinLabel": "LinkedIn",
     "linkedinText": "Retrouvez également mon profil professionnel sur LinkedIn.",
     "ctaTitle": "Vous aimeriez en discuter ?",
@@ -145,29 +134,6 @@ const TEXT=
     "contactSuccess": "Votre application de messagerie va ouvrir un brouillon. Vérifiez son contenu avant de l’envoyer.",
     "footer": "Coaching professionnel pour les cadres et managers qui évoluent dans un contexte international.",
     "footNote": "Site de présentation en préparation. Le formulaire n’est pas encore connecté.",
-    "offers": [
-      {
-        "title": "Leadership international et interculturel",
-        "short": "Développer sa manière de diriger, de communiquer et de prendre sa place dans un environnement où se rencontrent plusieurs cultures.",
-        "why": "Dans une équipe internationale, les habitudes de communication et les attentes peuvent varier considérablement. La façon de donner un retour, de prendre une décision ou d’exprimer un désaccord dépend souvent du contexte culturel. Comprendre ces différences permet de mieux collaborer, de construire des relations de confiance et d’affirmer sa place dans l’équipe.",
-        "who": "Cet accompagnement peut être utile à un manager qui dirige une équipe multiculturelle, à un expatrié qui prend ses fonctions dans un nouveau pays, à un collaborateur d’un groupe international, à un entrepreneur qui travaille dans un contexte international, ou à un jeune professionnel qui souhaite s’affirmer dans ses premières responsabilités.",
-        "topics": "Nous pouvons notamment aborder votre posture de manager, votre communication avec des interlocuteurs de cultures différentes, la façon dont vous présentez vos résultats et votre capacité à faire entendre votre point de vue."
-      },
-      {
-        "title": "Transitions et évolution professionnelles",
-        "short": "Traverser un changement, choisi ou subi, ou préparer une nouvelle étape de son parcours avec plus de clarté et de confiance.",
-        "why": "Un licenciement, une réorganisation, une mobilité internationale ou une évolution de ses responsabilités peuvent remettre en question ses repères. Mais une réflexion peut aussi naître d’une envie de changement : prendre une autre direction, retrouver du sens dans son travail ou repenser la place que l’on souhaite donner à son activité. Pour un entrepreneur, il peut s’agir de redéfinir son rôle ou d’aborder une nouvelle étape de développement de son entreprise.",
-        "who": "Cet accompagnement s’adresse aux managers, dirigeants, entrepreneurs et professionnels qui vivent une transition ou souhaitent faire évoluer leur parcours : changement de poste, reconversion, mobilité, prise de responsabilités ou transformation de leur activité.",
-        "topics": "Nous explorons ce que ce changement représente pour vous, les repères que vous souhaitez conserver ou faire évoluer, les freins à vos décisions et les pistes qui méritent d’être examinées. Nous travaillons aussi sur les premiers pas concrets pour avancer dans la direction choisie."
-      },
-      {
-        "title": "Efficacité professionnelle et gestion des priorités",
-        "short": "Retrouver de la clarté dans ses priorités, faire évoluer sa manière de travailler et consacrer davantage de temps et d’énergie aux actions qui comptent réellement.",
-        "why": "À force de répondre aux urgences, on peut perdre de vue les sujets importants. Pour un manager, cela peut se traduire par des sollicitations constantes, des difficultés à déléguer ou à poser des limites. Pour un entrepreneur, la gestion quotidienne peut prendre toute la place, au détriment du développement de son activité. Dans les deux cas, il ne s’agit pas seulement de mieux organiser son agenda, mais de comprendre ce qui empêche d’agir autrement.",
-        "who": "Cet accompagnement s’adresse aux managers, dirigeants et entrepreneurs qui portent de nombreuses responsabilités, se sentent dispersés ou surchargés, ou peinent à avancer sur leurs priorités malgré leurs efforts. Il est aussi ouvert aux professionnels qui souhaitent retrouver davantage de maîtrise dans leur quotidien.",
-        "topics": "Nous explorons votre rapport au temps, les décisions que vous repoussez, la difficulté à déléguer ou à dire non, les habitudes qui entretiennent la surcharge et les freins au passage à l’action. Entre les séances, vous expérimentez de nouvelles façons de fonctionner, puis nous examinons ce qui change concrètement et ce qui reste à ajuster."
-      }
-    ],
     "contactProcess": "Nous pourrons ensuite convenir d’un échange pour parler plus précisément de votre situation et déterminer si le coaching correspond à votre besoin. Ce premier contact ne vous engage à rien.",
     "portraitNote": "PORTRAIT PROFESSIONNEL À AJOUTER",
     "portraitCaption": "Un parcours personnel et professionnel entre deux pays.",
@@ -240,7 +206,6 @@ const TEXT=
     "pricingFirstBody": "Un temps pour présenter votre situation, poser vos questions et voir si le coaching correspond à vos attentes.",
     "pricingFirstCta": "Réserver un appel gratuit",
     "pricingSecondK": "02 / Accompagnement individuel",
-    "pricingPackNoPrice": "Tarif du forfait sur demande",
     "pricingSecondTitle": "Parcours de coaching",
     "pricingSecondMetric": "6 × 60 min",
     "pricingSecondMeta": "Six séances individuelles",
@@ -299,33 +264,26 @@ const TEXT=
     "aboutPhiloTitle": "How I approach coaching",
     "aboutPhilo": "Each coaching engagement begins with a conversation about your situation and what you hope to achieve. We agree on a focus for our work and identify practical ways to notice progress. During our sessions, we examine the situations on your mind and the choices you want to explore.",
     "aboutTraining": "Currently training as a professional coach at IFOD. Coaching conversations in English, French and Russian.",
-    "offersK": "Coaching",
-    "offersTitle": "Three areas of coaching",
-    "offersIntro": "Whether you lead a team, run your own business or are navigating a professional transition, coaching starts with your specific situation and the changes you want to make. These are three possible areas of focus.",
-    "forWhom": "Who it is for",
-    "workOn": "What we might explore",
-    "why": "Why it matters",
     "stepsK": "Working together",
-    "stepsTitle": "How the coaching works",
     "steps": [
       [
         "01",
-        "An initial conversation",
-        "We discuss your situation, the challenges you are facing and, above all, what you would like to see change in practical terms. This first conversation helps us understand your expectations, assess whether coaching is the right approach and see whether my way of working suits you."
+        "Define what you want to change",
+        "We start with a situation you are facing and agree what you want to change. Together we identify practical signs of progress."
       ],
       [
         "02",
-        "Clear objectives and indicators of change",
-        "We turn your initial intentions into specific objectives and clarify the results you want to achieve. Together, we identify the behaviours you would like to change and tangible indicators that will help us assess progress and recognise meaningful differences in your professional life."
+        "Explore and put ideas into practice",
+        "We look at how you respond, what gets in your way and what you can draw on. Between sessions, you try new ways of working in real situations."
       ],
       [
         "03",
-        "Putting change into practice — and making it last",
-        "Understanding a situation is not the same as changing it. Our work goes beyond insight or an action plan. We explore what holds change back, the patterns that keep repeating and the resources you can draw on to act differently. Between sessions, you put new approaches into practice. We then review what is changing, where resistance remains and what needs adjusting, with the aim of establishing concrete, lasting changes in your professional life."
+        "Adjust and make changes stick",
+        "We review what you observed, refine your actions and identify the practices you want to sustain over time."
       ]
     ],
     "offersCta": "Book a free introductory call",
-    "offersNote": "The first 30-minute call is complimentary. The coaching programme consists of six individual 60-minute sessions.",
+    "offersNote": "An initial conversation to talk about your situation and decide which approach suits you.",
     "ctaTitle": "Would you like to discuss your situation?",
     "ctaDesc": "We can arrange an initial conversation to talk about what is on your mind and whether coaching would be useful.",
     "contactBtn": "Write a message",
@@ -387,29 +345,6 @@ const TEXT=
     "contactSuccess": "Your email application should open a draft. Please check it before sending.",
     "footer": "Professional coaching for managers and leaders working across cultures.",
     "footNote": "Website in preparation. The contact form is not connected yet.",
-    "offers": [
-      {
-        "title": "International and Cross-Cultural Leadership",
-        "short": "Develop your own way of leading, communicating and establishing yourself in a multicultural professional environment.",
-        "why": "In international teams, expectations and communication styles can vary considerably. People may approach feedback, decisions and disagreement in different ways. Understanding these differences helps you work with colleagues, establish trust and feel more confident in your role.",
-        "who": "This may be relevant if you manage a multicultural team, have relocated for a new role, work with colleagues across several countries, run or build your own business in an international environment, or are at an early stage of your career and want to become more confident in your responsibilities.",
-        "topics": "We might explore how you lead, communicate across cultures, make your contribution visible and speak up in situations where you do not yet feel fully established."
-      },
-      {
-        "title": "Career Transitions and Development",
-        "short": "Navigate change, whether chosen or unexpected, or prepare for the next stage of your professional journey with greater clarity and confidence.",
-        "why": "Redundancy, restructuring, an international move or new responsibilities can unsettle familiar reference points. Sometimes the desire for change comes from within: exploring a different direction, finding renewed purpose or reconsidering what you want from your work. For entrepreneurs, this may involve redefining their role or moving the business into a new stage of development.",
-        "who": "For managers, senior leaders, entrepreneurs and professionals navigating a transition or considering their next step: a new role, career change, relocation, greater responsibility or a transformation of their business.",
-        "topics": "We explore what this change means to you, what you want to retain or rethink, what may be holding back your decisions and which possibilities deserve attention. We also identify practical first steps to move forward in your chosen direction."
-      },
-      {
-        "title": "Professional Effectiveness and Priorities",
-        "short": "Get clear on your priorities, change how you work and devote more time and energy to what genuinely matters.",
-        "why": "When each day is driven by urgent demands, important work can get pushed aside. For managers, this may mean constant interruptions, difficulty delegating or setting boundaries. For entrepreneurs, day-to-day operations may consume the time needed to grow their business. In either case, the challenge is not simply to manage a calendar better, but to understand what makes changing established patterns so difficult.",
-        "who": "For managers, senior leaders and entrepreneurs who carry significant responsibility, feel overloaded or pulled in too many directions, or struggle to make progress on their priorities despite their efforts. It can also benefit professionals who want more control over how they work.",
-        "topics": "We explore your relationship with time, decisions you postpone, challenges around delegation and boundaries, recurring patterns of overload and what gets in the way of taking action. Between sessions, you try different ways of working; together, we review what actually changes and what still needs adjusting."
-      }
-    ],
     "contactProcess": "We can then arrange a conversation to discuss your situation in more detail and see whether coaching is appropriate. There is no obligation to continue.",
     "portraitNote": "PROFESSIONAL PORTRAIT TO BE ADDED",
     "portraitCaption": "A personal and professional journey across two countries.",
@@ -482,7 +417,6 @@ const TEXT=
     "pricingFirstBody": "Tell me about your situation, ask any questions and find out whether coaching would be a good fit for you.",
     "pricingFirstCta": "Book a free call",
     "pricingSecondK": "02 / Individual coaching",
-    "pricingPackNoPrice": "Programme fee available on request",
     "pricingSecondTitle": "Coaching programme",
     "pricingSecondMetric": "6 × 60 min",
     "pricingSecondMeta": "Six individual sessions",
@@ -496,15 +430,11 @@ const TEXT=
     "pricingFooter": "Online booking is for the complimentary introductory call. Programme arrangements are agreed before coaching begins.",
     "pricingNavCta": "View fees and format",
     "pricingSectionK": "Fees and format",
-    "pricingSectionTitle": "How the coaching programme works",
-    "pricingSectionLead": "We start with a complimentary discovery call. If we agree to work together, I offer a programme of six individual coaching sessions.",
     "pricingSectionDiscoveryTitle": "Discovery call",
     "pricingSectionDiscoveryMeta": "30 minutes · Complimentary · Google Meet video call",
     "pricingSectionDiscoveryBody": "A first conversation to get acquainted, discuss your situation and answer your questions about coaching.",
     "pricingSectionPackTitle": "Coaching programme",
-    "pricingSectionPackMeta": "6 sessions of 60 minutes",
-    "pricingSectionPackBody": "Each session is tailored to your objectives. After every session, you receive a written summary of the key points and next steps. Sessions are available online or in person.",
-    "pricingSectionPrice": "Fee available on request",
+    "pricingSectionPackBody": "After each session, you receive a written summary of the key points and next steps. Sessions are available online or in person.",
     "linkedinLabel": "LinkedIn",
     "linkedinText": "You can also find my professional profile on LinkedIn."
   },
@@ -553,33 +483,26 @@ const TEXT=
     "aboutPhiloTitle": "Как я работаю",
     "aboutPhilo": "Работу мы начинаем с разговора о вашей ситуации и ожиданиях. Затем вместе определяем цель коучинга и конкретные признаки, по которым можно будет замечать изменения. На встречах подробно рассматриваем вопросы, которые вас занимают, и возможные решения.",
     "aboutTraining": "Прохожу обучение профессиональному коучингу в IFOD. Провожу встречи на русском, английском и французском языках.",
-    "offersK": "Коучинг",
-    "offersTitle": "Три направления работы",
-    "offersIntro": "Независимо от того, руководите ли вы командой, развиваете собственный бизнес или переживаете профессиональные перемены, коучинг строится вокруг вашей ситуации и тех изменений, которых вы хотите достичь. Вот три основных направления работы.",
-    "forWhom": "Кому это подходит",
-    "workOn": "Что мы можем обсудить",
-    "why": "Почему это важно",
     "stepsK": "Формат работы",
-    "stepsTitle": "Как проходит коучинг",
     "steps": [
       [
         "01",
-        "Первая встреча",
-        "Мы обсуждаем вашу ситуацию, трудности, с которыми вы сталкиваетесь, и прежде всего то, что вы хотели бы изменить на практике. Эта встреча помогает прояснить ваши ожидания, понять, подходит ли коучинг для вашего запроса, и определить, комфортен ли вам мой подход к работе."
+        "Определяем, что вы хотите изменить",
+        "Мы начинаем с конкретной ситуации и формулируем желаемый результат. Вместе определяем, по каким признакам вы сможете замечать прогресс."
       ],
       [
         "02",
-        "Цели и показатели изменений",
-        "Мы переводим ваш первоначальный запрос в конкретные цели и определяем, каких результатов вы хотите достичь. Вместе выделяем модели поведения, которые важно изменить, и наблюдаемые показатели, по которым можно будет оценивать прогресс и замечать реальные изменения в вашей профессиональной жизни."
+        "Ищем и пробуем новые подходы",
+        "Разбираем ваши реакции, препятствия и ресурсы. Между встречами вы пробуете новые способы действий в рабочих ситуациях."
       ],
       [
         "03",
-        "Воплотить изменения в жизнь и закрепить их",
-        "Понять ситуацию ещё не значит изменить её. Наша работа не ограничивается осознанием проблемы или составлением плана действий. Мы исследуем, что мешает переменам, какие привычные сценарии повторяются и на какие ресурсы вы можете опереться, чтобы действовать по-новому. Между сессиями вы пробуете новые способы поведения на практике. Затем мы разбираем, что меняется, где возникает сопротивление и что стоит скорректировать, чтобы конкретные изменения стали устойчивой частью вашей профессиональной жизни."
+        "Корректируем и закрепляем изменения",
+        "Обсуждаем, что изменилось на практике, уточняем следующие шаги и определяем, какие способы работы вы хотите сохранить."
       ]
     ],
     "offersCta": "Записаться на бесплатный звонок",
-    "offersNote": "Первый 30-минутный звонок бесплатный. Программа коучинга включает шесть индивидуальных сессий по 60 минут.",
+    "offersNote": "На первой встрече мы обсудим вашу ситуацию и подберём подходящий формат работы.",
     "ctaTitle": "Хотите обсудить свою ситуацию?",
     "ctaDesc": "Мы можем договориться о первой беседе, чтобы понять, что вас сейчас волнует и будет ли коучинг полезен.",
     "contactBtn": "Написать сообщение",
@@ -641,29 +564,6 @@ const TEXT=
     "contactSuccess": "Откроется черновик письма. Проверьте его перед отправкой.",
     "footer": "Профессиональный коучинг для руководителей и специалистов, работающих в международной среде.",
     "footNote": "Сайт находится в разработке. Контактная форма пока не подключена.",
-    "offers": [
-      {
-        "title": "Международное и межкультурное лидерство",
-        "short": "Развивать свой стиль руководства, увереннее общаться и находить своё место среди людей с разным культурным опытом.",
-        "why": "В международных командах различаются привычки общения и ожидания коллег. В разных деловых культурах по-своему принято давать обратную связь, принимать решения и выражать несогласие. Понимание этих особенностей помогает укреплять доверие, сотрудничать с коллегами и увереннее чувствовать себя в своей роли.",
-        "who": "Это направление может быть полезно руководителям мультикультурных команд, экспатам на новой должности, сотрудникам международных компаний, предпринимателям, работающим в международной среде, и молодым специалистам, которые хотят увереннее чувствовать себя в первых ответственных ролях.",
-        "topics": "Мы можем работать над вашей управленческой позицией, общением с коллегами из разных стран, умением представлять свои результаты и отстаивать точку зрения."
-      },
-      {
-        "title": "Профессиональные перемены и развитие карьеры",
-        "short": "Пройти через перемены — желанные или неожиданные — либо подготовиться к следующему этапу профессиональной жизни с большей ясностью и уверенностью.",
-        "why": "Увольнение, реорганизация, переезд в другую страну или новые обязанности могут изменить привычные ориентиры. Но желание перемен может возникнуть и по собственной инициативе: хочется выбрать другое направление, вернуть интерес к работе или пересмотреть профессиональные приоритеты. Для предпринимателя это может означать переосмысление своей роли или переход бизнеса на новый этап развития.",
-        "who": "Для руководителей, предпринимателей и специалистов, которые проходят через профессиональные изменения или задумываются о следующем шаге: смене должности, новой профессии, переезде, расширении ответственности или преобразовании собственного бизнеса.",
-        "topics": "Мы исследуем, что для вас означают эти перемены, какие ориентиры важно сохранить или пересмотреть, что мешает принимать решения и какие возможности стоит рассмотреть. Также намечаем конкретные первые шаги в выбранном направлении."
-      },
-      {
-        "title": "Эффективность в работе и управление приоритетами",
-        "short": "Определить действительно важные приоритеты, изменить привычные способы работы и направлять больше времени и энергии на то, что приносит результат.",
-        "why": "Когда день заполнен срочными делами, на важные задачи часто не остаётся времени. Руководителю могут мешать постоянные обращения сотрудников, сложности с делегированием и установлением границ. У предпринимателя повседневные операционные вопросы могут вытеснять развитие бизнеса. В обоих случаях дело не только в планировании времени, но и в привычках и внутренних барьерах, которые мешают действовать иначе.",
-        "who": "Для руководителей, управленцев и предпринимателей, на которых лежит много ответственности, которые чувствуют перегрузку, распыляются между задачами или с трудом продвигаются в важных направлениях. Это сопровождение также подходит специалистам, желающим лучше управлять своим рабочим временем и вниманием.",
-        "topics": "Мы исследуем отношение ко времени, откладываемые решения, трудности с делегированием и отказом, повторяющиеся причины перегрузки и препятствия на пути к действию. Между сессиями вы пробуете новые способы работы, а затем мы вместе анализируем реальные изменения и то, что ещё нужно скорректировать."
-      }
-    ],
     "contactProcess": "Затем мы сможем договориться о встрече, чтобы подробнее обсудить вашу ситуацию и понять, подходит ли вам коучинг. Эта беседа ни к чему вас не обязывает.",
     "portraitNote": "МЕСТО ДЛЯ ПРОФЕССИОНАЛЬНОГО ПОРТРЕТА",
     "portraitCaption": "Личный и профессиональный опыт жизни в двух странах.",
@@ -736,7 +636,6 @@ const TEXT=
     "pricingFirstBody": "Вы сможете рассказать о своей ситуации, задать вопросы и понять, подходит ли вам мой формат работы.",
     "pricingFirstCta": "Записаться на бесплатный звонок",
     "pricingSecondK": "02 / Индивидуальный коучинг",
-    "pricingPackNoPrice": "Стоимость программы — по запросу",
     "pricingSecondTitle": "Программа коучинга",
     "pricingSecondMetric": "6 × 60 мин",
     "pricingSecondMeta": "Шесть индивидуальных сессий",
@@ -750,48 +649,41 @@ const TEXT=
     "pricingFooter": "Через календарь можно записаться на бесплатный ознакомительный звонок. Условия программы мы согласуем до начала коучинга.",
     "pricingNavCta": "Стоимость и формат",
     "pricingSectionK": "Стоимость и условия",
-    "pricingSectionTitle": "Формат коучингового сопровождения",
-    "pricingSectionLead": "Мы начинаем с бесплатного ознакомительного звонка. Если решаем работать вместе, я предлагаю программу из шести индивидуальных коучинговых сессий.",
     "pricingSectionDiscoveryTitle": "Ознакомительный звонок",
     "pricingSectionDiscoveryMeta": "30 минут · Бесплатно · Видеовстреча в Google Meet",
     "pricingSectionDiscoveryBody": "Первая беседа, чтобы познакомиться, обсудить вашу ситуацию и ответить на вопросы о коучинге.",
     "pricingSectionPackTitle": "Программа коучинга",
-    "pricingSectionPackMeta": "6 сессий по 60 минут",
-    "pricingSectionPackBody": "Каждая сессия строится с учётом ваших целей. После каждой встречи вы получаете письменное резюме ключевых выводов и следующих шагов. Сессии проходят онлайн или очно.",
-    "pricingSectionPrice": "Стоимость по запросу",
+    "pricingSectionPackBody": "После каждой встречи вы получаете письменное резюме с ключевыми выводами и следующими шагами. Сессии проходят онлайн или очно.",
     "linkedinLabel": "LinkedIn",
     "linkedinText": "Мой профессиональный профиль также можно посмотреть на LinkedIn."
   }
-}
-;
+};
 
 const HOME=
 {
   "fr": {
     "eyebrow": "YULIA JACQUES · COACHING PROFESSIONNEL",
-    "headline": "Coaching professionnel pour <em>dirigeants, managers, entrepreneurs et professionnels</em>",
-    "fields": "Leadership international · Transitions professionnelles · Priorités et efficacité",
-    "lead": "J’accompagne les dirigeants, managers, entrepreneurs et professionnels qui souhaitent développer leur leadership, traverser un changement ou faire évoluer leur manière de travailler et de décider.",
-    "support": "Nos séances offrent un cadre confidentiel pour prendre du recul, examiner votre situation et avancer vers des décisions qui vous correspondent.",
+    "headline": "Coaching professionnel et mentorat de carrière <em>en contexte international</em>",
+    "fields": "Management d’équipes multiculturelles · Communication interculturelle",
+    "lead": "J’accompagne les managers, dirigeants, entrepreneurs et professionnels qui souhaitent faire évoluer leur façon de manager, mieux communiquer dans une équipe multiculturelle ou franchir une étape dans leur carrière.",
     "book": "Réserver un appel découverte gratuit",
     "explore": "Découvrir les accompagnements",
     "caption": "Yulia Jacques · Coaching professionnel",
     "tagline": "En français · English · По-русски",
-    "langHeroTitle": "Votre coaching, dans la langue de votre choix",
+    "langHeroTitle": "Séances dans la langue de votre choix",
     "langHeroList": "Français · English · Русский",
-    "langHeroExpl": "L’appel découverte et les séances se déroulent dans la langue qui vous convient.",
-    "langCoachingNote": "Tous mes accompagnements sont proposés en français, en anglais ou en russe. Vous choisissez la langue de nos échanges.",
+    "langCoachingNote": "Coaching et mentorat en français, en anglais ou en russe. Vous choisissez la langue des séances.",
     "langBookingTitle": "Choisissez la langue de votre échange",
-    "langBookingDescription": "L’appel découverte et les séances de coaching peuvent se dérouler en français, en anglais ou en russe.",
+    "langBookingDescription": "L’appel découverte et les séances de coaching ou de mentorat peuvent se dérouler en français, en anglais ou en russe.",
     "langBookingFormHint": "Après avoir choisi un créneau, indiquez la langue souhaitée dans le formulaire de réservation Google Agenda.",
     "aboutTitle": "Une expérience concrète du monde professionnel international",
-    "aboutText": "Diriger des équipes multiculturelles, répondre à des objectifs exigeants, évoluer dans des organisations complexes ou traverser des changements professionnels : je connais ces réalités de l’intérieur, après plus de quinze ans dans des environnements internationaux.||Cette expérience me permet de comprendre la complexité de votre contexte professionnel, sans perdre de vue ce qui vous est propre. En coaching, elle nourrit mon écoute et mon questionnement pour vous aider à prendre du recul, explorer de nouvelles perspectives et avancer dans vos propres choix.",
+    "aboutText": "Pendant plus de quinze ans dans l’éducation internationale, j’ai dirigé des équipes multiculturelles et développé des partenariats dans plusieurs pays. Installée en France depuis 2018, j’y ai poursuivi ma carrière dans une nouvelle langue de travail.||Ces expériences nourrissent ma façon de travailler. En coaching, elles m’aident à comprendre les situations de management et de communication que vous vivez. En mentorat, elles éclairent le travail sur la façon de présenter votre parcours à des interlocuteurs qui découvrent votre environnement professionnel.",
     "fact1": "15+ ans",
     "fact1sub": "d’expérience professionnelle internationale",
     "fact2": "MBA",
     "fact2sub": "Grenoble École de Management · Distinction",
     "fact3": "FR · EN · RU",
-    "fact3sub": "coaching en trois langues",
+    "fact3sub": "coaching et mentorat en trois langues",
     "stripTitle": "Un premier échange de 30 minutes, gratuit",
     "stripBody": "Faisons connaissance et parlons de votre situation. Vous pourrez poser vos questions avant de décider si vous souhaitez commencer un accompagnement.",
     "stripCta": "Choisir un créneau",
@@ -802,9 +694,9 @@ const HOME=
     "contactNav": "Contact",
     "headerShort": "Réserver",
     "linkedinNav": "LinkedIn",
-    "brandSub": "Leadership & carrière · Coaching professionnel",
-    "footerText": "Coaching professionnel individuel · Leadership international, transitions, priorités et efficacité.",
-    "meta": "Coaching professionnel pour dirigeants, managers, entrepreneurs et professionnels : leadership international, transitions, efficacité et gestion des priorités.",
+    "brandSub": "Coaching & mentorat de carrière",
+    "footerText": "Coaching professionnel et mentorat de carrière en contexte international.",
+    "meta": "Coaching et mentorat de carrière en français, anglais et russe. Management d’équipes multiculturelles, communication interculturelle et transitions de carrière.",
     "pageAbout": "Mon parcours",
     "pageCoaching": "Mes accompagnements",
     "pagePricing": "Tarifs & modalités",
@@ -813,94 +705,89 @@ const HOME=
   },
   "en": {
     "eyebrow": "YULIA JACQUES · PROFESSIONAL COACHING",
-    "headline": "Professional coaching for <em>leaders, managers, entrepreneurs and experienced professionals</em>",
-    "fields": "International leadership · Career transitions · Effectiveness & priorities",
-    "lead": "I coach leaders, managers, entrepreneurs and professionals who want to develop their leadership, navigate change or transform how they work and make decisions.",
-    "support": "Our sessions provide a confidential space to step back, explore your situation and work towards decisions that feel right for you.",
+    "headline": "Coaching and career mentoring <em>in international settings</em>",
+    "fields": "Managing multicultural teams · Cross-cultural communication",
+    "lead": "I work with managers, leaders, entrepreneurs and professionals who want to develop how they lead, communicate more effectively in multicultural teams or take the next step in their career.",
     "book": "Book a free discovery call",
-    "explore": "Explore coaching services",
+    "explore": "Explore coaching and mentoring",
     "caption": "Yulia Jacques · Professional coaching",
     "tagline": "Français · English · Русский",
-    "langHeroTitle": "Your coaching, in the language of your choice",
+    "langHeroTitle": "Sessions in the language of your choice",
     "langHeroList": "English · Français · Русский",
-    "langHeroExpl": "Your discovery call and coaching sessions can take place in the language you prefer.",
-    "langCoachingNote": "All coaching programmes are available in English, French or Russian. You choose the language we work in.",
+    "langCoachingNote": "Coaching and mentoring are available in English, French or Russian. You choose the language for your sessions.",
     "langBookingTitle": "Choose the language for our conversation",
-    "langBookingDescription": "Your discovery call and coaching sessions can take place in English, French or Russian.",
+    "langBookingDescription": "Your discovery call and your coaching or mentoring sessions can take place in English, French or Russian.",
     "langBookingFormHint": "After choosing a time, specify your preferred language in the Google Calendar booking form.",
     "aboutTitle": "First-hand experience of international professional life",
-    "aboutText": "Leading multicultural teams, meeting demanding targets, working within complex organisations or navigating professional change: these are realities I know first-hand after more than fifteen years in international environments.||This experience helps me understand the complexity of your professional context while remaining attentive to what is unique to you. In coaching, it informs how I listen and ask questions, helping you step back, explore new perspectives and move forward with your own choices.",
+    "aboutText": "I spent more than fifteen years in international education, leading multicultural teams and building partnerships across several countries. After moving to France in 2018, I continued my career in a new working language.||Those experiences shape how I work. In coaching, they help me understand the management and communication situations you face. In mentoring, they inform how we present your experience to people unfamiliar with the context in which you gained it.",
     "fact1": "15+ years",
     "fact1sub": "of international professional experience",
     "fact2": "MBA",
     "fact2sub": "Grenoble École de Management · Distinction",
     "fact3": "FR · EN · RU",
-    "fact3sub": "coaching in three languages",
+    "fact3sub": "coaching and mentoring in three languages",
     "stripTitle": "A free 30-minute conversation",
     "stripBody": "We can get acquainted, talk through your situation and answer your questions before deciding whether you would like to work together.",
     "stripCta": "Choose a time",
     "homeNav": "Home",
     "aboutNav": "About",
-    "coachingNav": "Coaching",
+    "coachingNav": "Services",
     "pricingNav": "Fees",
     "contactNav": "Contact",
     "headerShort": "Book",
     "linkedinNav": "LinkedIn",
-    "brandSub": "Leadership & career · Professional coaching",
-    "footerText": "Individual professional coaching · International leadership, career transitions, effectiveness and priorities.",
-    "meta": "Professional coaching for leaders, managers, entrepreneurs and professionals: international leadership, career transitions, effectiveness and priorities.",
+    "brandSub": "Coaching & career mentoring",
+    "footerText": "Professional coaching and career mentoring in international settings.",
+    "meta": "Coaching and career mentoring in English, French and Russian. Managing multicultural teams, cross-cultural communication and career transitions.",
     "pageAbout": "About me",
-    "pageCoaching": "Coaching services",
+    "pageCoaching": "Coaching and career mentoring",
     "pagePricing": "Fees & format",
     "pageContact": "Get in touch",
     "contactNote": "Sessions are available in English, French and Russian, online or in person."
   },
   "ru": {
     "eyebrow": "YULIA JACQUES · ПРОФЕССИОНАЛЬНЫЙ КОУЧИНГ",
-    "headline": "Профессиональный коучинг для <em>руководителей, менеджеров, предпринимателей и специалистов</em>",
-    "fields": "Лидерство в международной среде · Карьерные перемены · Приоритеты и эффективность",
-    "lead": "Я сопровождаю руководителей, менеджеров, предпринимателей и специалистов, которые хотят развивать лидерские навыки, проходить через перемены или менять свой подход к работе и принятию решений.",
-    "support": "Наши встречи — это конфиденциальное пространство, где можно взглянуть на ситуацию со стороны, разобраться в своих вопросах и найти решения, которые подходят именно вам.",
+    "headline": "Коучинг и карьерное менторство <em>в международной среде</em>",
+    "fields": "Управление мультикультурными командами · Межкультурная коммуникация",
+    "lead": "Я работаю с руководителями, менеджерами, предпринимателями и специалистами, которые хотят развить свой стиль управления, наладить общение в международной команде или сделать следующий шаг в карьере.",
     "book": "Записаться на бесплатную встречу",
-    "explore": "Направления коучинга",
+    "explore": "Коучинг и менторство",
     "caption": "Yulia Jacques · Профессиональный коучинг",
     "tagline": "Français · English · Русский",
-    "langHeroTitle": "Коучинг на удобном для вас языке",
+    "langHeroTitle": "Встречи на удобном для вас языке",
     "langHeroList": "Русский · Français · English",
-    "langHeroExpl": "Ознакомительная встреча и коучинговые сессии проходят на выбранном вами языке.",
-    "langCoachingNote": "Все программы коучинга доступны на русском, французском и английском языках. Вы сами выбираете язык общения.",
+    "langCoachingNote": "Коучинг и менторство доступны на русском, французском и английском. Вы сами выбираете язык встреч.",
     "langBookingTitle": "Выберите удобный язык общения",
-    "langBookingDescription": "Ознакомительная встреча и последующие сессии могут проходить на русском, французском или английском языке.",
+    "langBookingDescription": "Ознакомительная встреча, коучинг и менторство доступны на русском, французском и английском языках.",
     "langBookingFormHint": "После выбора времени укажите предпочитаемый язык в форме записи Google Календаря.",
-    "aboutTitle": "Мой опыт работы в международной профессиональной среде",
-    "aboutText": "Руководство международными командами, высокие требования к результатам, работа в сложных организациях и профессиональные перемены — всё это мне знакомо изнутри благодаря более чем пятнадцати годам работы в международной среде.||Этот опыт позволяет мне понимать сложность вашего профессионального контекста, не упуская из виду вашу индивидуальную ситуацию. В коучинге он помогает мне внимательнее слушать и задавать вопросы, чтобы вы могли посмотреть на происходящее со стороны, увидеть новые перспективы и принять собственные решения.",
+    "aboutTitle": "Мой опыт работы в международной среде",
+    "aboutText": "Более пятнадцати лет я работала в международном образовании, руководила мультикультурными командами и развивала партнёрства в разных странах. В 2018 году я переехала во Францию и продолжила карьеру на новом для себя рабочем языке.||Этот опыт помогает мне понимать ситуации, с которыми вы сталкиваетесь в управлении и общении с командой. В менторстве мы используем его, чтобы найти способ рассказать о вашем опыте людям, которым незнакома среда, где вы его получили.",
     "fact1": "15+ лет",
     "fact1sub": "опыта работы в международных организациях",
     "fact2": "MBA",
     "fact2sub": "Grenoble École de Management · с отличием",
     "fact3": "FR · EN · RU",
-    "fact3sub": "коучинг на трёх языках",
+    "fact3sub": "коучинг и менторство на трёх языках",
     "stripTitle": "Первая встреча — 30 минут бесплатно",
     "stripBody": "Мы познакомимся, поговорим о вашей ситуации и обсудим ваши вопросы. После этого вы сможете решить, подходит ли вам такой формат работы.",
     "stripCta": "Выбрать время",
     "homeNav": "Главная",
     "aboutNav": "Обо мне",
-    "coachingNav": "Коучинг",
+    "coachingNav": "Услуги",
     "pricingNav": "Стоимость",
     "contactNav": "Контакты",
     "headerShort": "Запись",
     "linkedinNav": "LinkedIn",
-    "brandSub": "Лидерство и карьера · Коучинг",
-    "footerText": "Индивидуальный профессиональный коучинг · Лидерство, карьерные перемены, приоритеты и эффективность.",
-    "meta": "Коучинг для руководителей, предпринимателей и специалистов: международное лидерство, профессиональные перемены, эффективность и управление приоритетами.",
+    "brandSub": "Коучинг и карьерное менторство",
+    "footerText": "Профессиональный коучинг и карьерное менторство в международной среде.",
+    "meta": "Коучинг и карьерное менторство на русском, французском и английском. Управление международными командами, межкультурная коммуникация и карьерные переходы.",
     "pageAbout": "Обо мне",
-    "pageCoaching": "Направления коучинга",
+    "pageCoaching": "Коучинг и карьерное менторство",
     "pagePricing": "Стоимость и формат",
     "pageContact": "Связаться со мной",
     "contactNote": "Сессии проводятся на русском, английском и французском языках онлайн или очно."
   }
-}
-;
+};
 
 const PAGE = document.body.dataset.page || 'home';
 const params = new URLSearchParams(location.search);
@@ -909,7 +796,16 @@ const $ = selector => document.querySelector(selector);
 const e = value => String(value).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const ROUTES={home:'index.html',about:'about.html',coaching:'coaching.html',tarifs:'tarifs.html',contact:'contact.html'};
 function urlFor(page,hash=''){return ROUTES[page]+(language==='fr'?'':'?lang='+encodeURIComponent(language))+(hash?'#'+hash:'')}
-const PACKAGE_PRICE=''; // Fill only when a public price for six sessions is confirmed.
+const COACHING_SESSION_PRICE = 150;
+const COACHING_PROGRAMME_SESSIONS = 6;
+const MENTORING_PACKAGE_SESSION_PRICE = 160;
+const MENTORING_CUSTOM_SESSION_PRICE = 180;
+
+function formatPrice(amount) {
+  return new Intl.NumberFormat(language, {
+    style: 'currency', currency: 'EUR', minimumFractionDigits: 0
+  }).format(amount);
+}
 const BOOKING_URL='https://calendar.app.google/RwhKF2XNBLoir8R66'; // Public Google Calendar booking page.
 const LINKEDIN_URL='https://www.linkedin.com/in/yulia-jacques';
 function navHeader(c){return `<header><div class="wrap head"><a class="brand" href="${urlFor('home')}" aria-label="Yulia Jacques"><span class="monogram">YJ</span><span><span class="brand-text">YULIA JACQUES</span><br><span class="brand-sub">${c.brandSub}</span></span></a><nav id="nav" class="main-nav" aria-label="Site navigation">${[['home',c.homeNav],['coaching',c.coachingNav],['about',c.aboutNav],['contact',c.contactNav]].map(([slug,label])=>`<a href="${urlFor(slug)}" class="${slug===PAGE?'active':''}" ${slug===PAGE?'aria-current="page"':''}>${label}</a>`).join('')}</nav><div class="langs" aria-label="Language"><button data-lang="fr" class="${language==='fr'?'active':''}" aria-label="Français">FR</button><button data-lang="en" class="${language==='en'?'active':''}" aria-label="English">EN</button><button data-lang="ru" class="${language==='ru'?'active':''}" aria-label="Русский">RU</button></div><a class="header-book-cta" href="${urlFor('contact','booking')}" aria-label="${e(c.book)}"><span class="header-book-full">${c.book}</span><span class="header-book-short">${c.headerShort}</span><span class="header-book-arrow" aria-hidden="true">↗</span></a><button id="menu" class="menu" type="button" aria-label="Menu" aria-expanded="false">☰</button></div></header>`}
@@ -917,7 +813,7 @@ function footer(c){return `<footer class="footer-redesign" id="footer"><div clas
 <a class="footer-social-link" href="mailto:coach@yuliajacques.com" title="coach@yuliajacques.com" aria-label="${c.contactNav} — coach@yuliajacques.com"><svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
 <a class="footer-social-link" href="${LINKEDIN_URL}" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn — Yulia Jacques (nouvel onglet)"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="2"/><path d="M7.4 10.2v7.1m0-10v.1M11.3 17.3v-7.1m0 3a3 3 0 0 1 6 0v4.1"/></svg></a>
 </div><div class="language-note">FRANÇAIS · ENGLISH · РУССКИЙ</div></div><div class="footer-menu">${[['home',c.homeNav],['coaching',c.coachingNav],['about',c.aboutNav],['contact',c.contactNav]].map(([slug,label])=>`<a href="${urlFor(slug)}">${label}</a>`).join('')}</div></div><div class="footer-bottom">© ${new Date().getFullYear()} Yulia Jacques · <span>${c.brandSub}</span></div></div></footer>`}
-function home(t,c){return `<section class="hero-multipage"><div class="wrap"><div class="hero-two"><div class="hero-copy"><div class="hero-languages" aria-label="${e(c.langHeroTitle)}"><span class="hero-languages-title">${c.langHeroTitle}</span><span class="hero-languages-list">${c.langHeroList}</span></div><h1>${c.headline}</h1><div class="hero-specialties">${c.fields}</div><p class="hero-lead">${c.lead}</p><p class="hero-detail">${c.support}</p><div class="actions"><a class="btn" href="${urlFor('contact','booking')}">${c.book} &nbsp;↗</a><a class="btn btn-secondary" href="${urlFor('coaching')}">${c.explore}</a></div><p class="hero-languages-expl">${c.langHeroExpl}</p></div><div class="hero-image-card"><img src="assets/yulia-jacques-portrait.jpg" alt="Yulia Jacques" fetchpriority="high" width="1200" height="1200"></div></div></div></section><section class="home-below"><div class="wrap"><div class="home-info"><div><h2>${c.aboutTitle}</h2><div class="home-about-copy">${c.aboutText.split('||').map(paragraph=>`<p>${paragraph}</p>`).join('')}</div><div class="actions" style="margin-top:18px"><a class="btn btn-secondary" href="${urlFor('about')}">${c.aboutNav} &nbsp;↗</a></div></div><div class="home-facts"><div class="home-fact"><strong>${c.fact1}</strong><span>${c.fact1sub}</span></div><div class="home-fact"><strong>${c.fact2}</strong><span>${c.fact2sub}</span></div><div class="home-fact"><strong>${c.fact3}</strong><span>${c.fact3sub}</span></div></div></div></div></section><section class="secondary-strip"><div class="wrap secondary-strip-inner"><div><h2>${c.stripTitle}</h2><p>${c.stripBody}</p></div><a class="btn" href="${urlFor('contact','booking')}">${c.stripCta} &nbsp;↗</a></div></section>`}
+function home(t,c){return `<section class="hero-multipage"><div class="wrap"><div class="hero-two"><div class="hero-copy"><div class="hero-languages" aria-label="${e(c.langHeroTitle)}"><span class="hero-languages-title">${c.langHeroTitle}</span><span class="hero-languages-list">${c.langHeroList}</span></div><h1>${c.headline}</h1><div class="hero-specialties">${c.fields}</div><p class="hero-lead">${c.lead}</p><div class="actions"><a class="btn" href="${urlFor('contact','booking')}">${c.book} &nbsp;↗</a><a class="btn btn-secondary" href="${urlFor('coaching')}">${c.explore}</a></div></div><div class="hero-image-card"><img src="assets/yulia-jacques-portrait.jpg" alt="Yulia Jacques" fetchpriority="high" width="1200" height="1200"></div></div></div></section>${offerOverview(MENTORING[language], true)}<section class="home-below"><div class="wrap"><div class="home-info"><div><h2>${c.aboutTitle}</h2><div class="home-about-copy">${c.aboutText.split('||').map(paragraph=>`<p>${paragraph}</p>`).join('')}</div><div class="actions" style="margin-top:18px"><a class="btn btn-secondary" href="${urlFor('about')}">${c.aboutNav} &nbsp;↗</a></div></div><div class="home-facts"><div class="home-fact"><strong>${c.fact1}</strong><span>${c.fact1sub}</span></div><div class="home-fact"><strong>${c.fact2}</strong><span>${c.fact2sub}</span></div><div class="home-fact"><strong>${c.fact3}</strong><span>${c.fact3sub}</span></div></div></div></div></section><section class="secondary-strip"><div class="wrap secondary-strip-inner"><div><h2>${c.stripTitle}</h2><p>${c.stripBody}</p></div><a class="btn" href="${urlFor('contact','booking')}">${c.stripCta} &nbsp;↗</a></div></section>`}
 function pageHeading(label,headline,description){return `<div class="page-hero page-hero-small"><div class="wrap"><div class="eyebrow">${label}</div><h1>${headline}</h1>${description?`<p class="lead">${description}</p>`:''}</div></div>`}
 function aboutPage(t,c){return `<div class="multipage-content"><section id="about" class="section about-section"><div class="wrap">
   <div class="about-intro-grid"><div>
@@ -932,14 +828,461 @@ function aboutPage(t,c){return `<div class="multipage-content"><section id="abou
   <div class="about-cta"><a class="btn" href="${urlFor('coaching')}">${t.aboutCta} &nbsp;↗</a></div>
 </div></section>
  </div>`}
-function coachingPage(t,c){return `<div class="multipage-content editorial-coaching">
-<section class="coaching-intro" id="offers"><div class="wrap coaching-intro-grid"><div><div class="eyebrow">${t.offersK}</div><h1>${t.offersTitle}</h1><div class="coaching-intro-rule"></div></div><div class="coaching-intro-aside"><p>${t.offersIntro}</p><p class="coaching-language-notice">${c.langCoachingNote}</p><a class="btn btn-secondary" href="#areas">${t.offersK} &darr;</a></div></div></section>
-<section class="coaching-offers" id="areas"><div class="wrap">${t.offers.map((o,i)=>`<article class="editorial-offer"><div class="editorial-offer-head"><span class="editorial-offer-no">0${i+1}</span><div class="eyebrow">${t.offersK}</div><h2>${o.title}</h2></div><div class="editorial-offer-body"><p class="editorial-offer-intro">${o.short}</p><div class="editorial-offer-detail"><div class="editorial-offer-sub"><h3>${t.why}</h3><p>${o.why}</p></div><div class="editorial-offer-sub"><h3>${t.forWhom}</h3><p>${o.who}</p></div><div class="editorial-offer-sub wide"><h3>${t.workOn}</h3><p>${o.topics}</p></div></div></div></article>`).join('')}</div></section>
-<section class="coaching-process" id="process"><div class="wrap"><div class="eyebrow">${t.stepsK}</div><h2>${t.stepsTitle}</h2><div class="coaching-process-grid">${t.steps.map((s,i)=>`<article class="coaching-process-step"><span class="coaching-step-no">${s[0]}</span><h3>${s[1]}</h3><p>${s[2]}</p></article>`).join('')}</div></div></section>
-<section class="coaching-cta"><div class="wrap coaching-cta-inner"><div><h2>${t.offersCta}</h2><p>${t.offersNote}</p></div><a class="btn" href="${urlFor('contact','booking')}">${c.book} &nbsp;↗</a></div></section>
-<section class="coaching-fees" id="format"><div class="wrap"><div class="eyebrow">${t.pricingSectionK}</div><div class="coaching-fees-intro"><h2>${t.pricingSectionTitle}</h2><p>${t.pricingSectionLead}</p></div><div class="coaching-fees-grid"><article class="editorial-fee"><span class="eyebrow">01 · ${t.pricingFree}</span><h3>${t.pricingSectionDiscoveryTitle}</h3><div class="fee-meta">${t.pricingSectionDiscoveryMeta}</div><p>${t.pricingSectionDiscoveryBody}</p><div class="fee-bottom"><a class="btn" href="${urlFor('contact','booking')}">${t.bookingHeroCta} &nbsp;↗</a></div></article><article class="editorial-fee"><span class="eyebrow">02 · ${t.pricingSectionPrice}</span><h3>${t.pricingSectionPackTitle}</h3><div class="fee-meta">${t.pricingSectionPackMeta}</div><p>${t.pricingSectionPackBody}</p></article></div></div></section>
-</div>`}
-function pricingPage(t,c){const displayPrice=PACKAGE_PRICE.trim()?e(PACKAGE_PRICE.trim()):t.pricingPackNoPrice;return `<div class="multipage-content"><section id="pricing" class="section pricing-section"><div class="wrap">
+const MENTORING = {
+  fr: {
+    pageTitle: 'Coaching et mentorat de carrière',
+    pageIntro: "Vous prenez la responsabilité d’une équipe multiculturelle ou préparez votre prochaine étape professionnelle ? Choisissez l’accompagnement qui correspond à votre situation.",
+    coachingAreas: 'Découvrir le coaching',
+    coachingLabel: 'Coaching professionnel',
+    processTitle: 'Comment se déroule le coaching',
+    formatTitle: "Tarif et modalités du coaching",
+    title: 'Mentorat de carrière',
+    intro: "Vous visez un nouveau poste, un autre secteur ou un nouveau marché ? Je vous apporte des méthodes, des exemples et un retour direct pour préciser votre positionnement, rendre vos réalisations compréhensibles et préparer vos échanges.",
+    fixed: 'Parcours complet',
+    perSession: 'par séance',
+    total: 'Total',
+    duration: '60 min par séance',
+    programmePeriod: 'Sur 3 mois',
+    fixedIntro: 'Un parcours structuré pour travailler les étapes essentielles de votre recherche, de votre positionnement à l’entretien.',
+    chooseFixed: 'Choisir le parcours complet',
+    flexible: 'Mentorat à la carte',
+    flexibleMeta: '1 séance ou plus',
+    flexibleIntro: 'Composez votre parcours en fonction de votre priorité. Choisissez les thèmes, l’ordre des séances et le nombre de fois que vous souhaitez travailler chaque sujet.',
+    start: 'Composer mon parcours',
+    subjects: 'Choisissez vos séances',
+    add: 'Ajouter',
+    addSubject: 'Ajouter une séance — ',
+    cart: 'Votre sélection',
+    viewCart: 'Voir ma sélection',
+    count: ['séance', 'séances', 'séances'],
+    empty: 'Ajoutez une séance pour commencer.',
+    full: 'Parcours complet',
+    custom: 'À la carte',
+    edit: 'Revenir à ma sélection à la carte',
+    earlier: 'Monter la séance',
+    later: 'Descendre la séance',
+    remove: 'Retirer la séance',
+    send: 'Envoyer ma sélection par e-mail',
+    sendHint: 'Le bouton ouvre un brouillon d’e-mail avec vos séances et le total. Nous conviendrons ensuite des dates ensemble.',
+    book: 'Réserver un appel découverte gratuit',
+    emailSubject: 'Ma sélection de séances de mentorat',
+    emailOpening: 'Bonjour Yulia,\n\nJe souhaite échanger avec vous à propos de cette sélection de séances de mentorat.',
+    emailClosing: 'Pourriez-vous me préciser vos disponibilités ?\n\nMerci,',
+    overviewTitle: "Coaching ou mentorat de carrière",
+    coachingSummary: "Prenez du recul sur une situation de management ou de communication et faites évoluer votre façon d’agir au travail.",
+    mentoringSummary: "Précisez votre cible et apprenez à présenter votre expérience à un recruteur ou à un contact sur un nouveau marché.",
+    mentoringAreas: "Découvrir le mentorat",
+    coachingTopicsTitle: "Les situations que nous pouvons travailler",
+    coachingTopics: [
+      ["Prendre la direction d’une équipe multiculturelle", "Clarifier vos attentes, construire des repères communs et trouver votre manière de prendre votre place."],
+      ["Donner un feedback délicat", "Explorer comment votre message peut être compris, préparer la conversation puis ajuster votre approche à partir de ce qui s’est passé."],
+      ["Faire avancer une décision entre le siège et les équipes locales", "Comprendre les attentes de chacun et faire évoluer votre façon de communiquer et de mobiliser vos interlocuteurs."],
+      ["Traverser une transition professionnelle", "Clarifier votre direction dans un nouveau rôle, une mobilité internationale ou une période de changement."]
+    ],
+    coachingMethod: "Le coaching vous aide à prendre du recul sur une situation professionnelle et à faire évoluer votre manière d’agir. Nous suivons les effets de vos choix dans votre quotidien, au fil des séances.",
+    mentoringExample: "Par exemple, vous avez exercé des responsabilités à l’étranger. À partir d’une offre réelle, nous simulons un entretien dans la langue prévue et travaillons la façon d’expliquer vos responsabilités et vos résultats.",
+    topics: {
+      positioning: ['Positionnement professionnel', 'Définir les postes à cibler et formuler ce que votre expérience peut apporter.'],
+      pitch: ['Pitch professionnel', 'Préparer une présentation courte, la tester à l’oral et l’adapter à votre interlocuteur.'],
+      star: ['Réalisations STAR', 'Structurer vos exemples pour mettre en évidence votre contribution et les résultats obtenus.'],
+      network: ['Stratégie de réseautage', 'Identifier les personnes à approcher, préparer vos messages et vos premiers échanges.'],
+      interview: ['Simulation d’entretien', 'Vous entraîner à partir d’une offre réelle et recevoir un retour précis sur vos réponses.']
+    }
+  },
+  en: {
+    pageTitle: 'Coaching and career mentoring',
+    pageIntro: "Are you stepping into leadership of a multicultural team or preparing for your next career move? Choose the support that fits your situation.",
+    coachingAreas: 'Explore coaching',
+    coachingLabel: 'Professional coaching',
+    processTitle: 'How coaching works',
+    formatTitle: "Coaching fee and format",
+    title: 'Career mentoring',
+    intro: "Are you targeting a new role, industry or job market? I share methods, examples and direct feedback to help you clarify your positioning, communicate your achievements and prepare for important conversations.",
+    fixed: 'Complete programme',
+    perSession: 'per session',
+    total: 'Total',
+    duration: '60 min per session',
+    programmePeriod: 'Over 3 months',
+    fixedIntro: 'A structured programme covering the essential steps of your job search, from career positioning to interview preparation.',
+    chooseFixed: 'Choose the complete programme',
+    flexible: 'Mix and match',
+    flexibleMeta: '1 session or more',
+    flexibleIntro: 'Build a programme around your priorities. Choose the topics, the order of your sessions and how often you want to work on each topic.',
+    start: 'Build my programme',
+    subjects: 'Choose your sessions',
+    add: 'Add',
+    addSubject: 'Add a session — ',
+    cart: 'Your selection',
+    viewCart: 'View my selection',
+    count: ['session', 'sessions', 'sessions'],
+    empty: 'Add a session to get started.',
+    full: 'Complete programme',
+    custom: 'Mix and match',
+    edit: 'Return to my custom selection',
+    earlier: 'Move session up',
+    later: 'Move session down',
+    remove: 'Remove session',
+    send: 'Email my selection',
+    sendHint: 'This opens an email draft with your sessions and the total. We’ll then agree on the dates together.',
+    book: 'Book a free discovery call',
+    emailSubject: 'My career mentoring session selection',
+    emailOpening: 'Hi Yulia,\n\nI’d like to discuss the following career mentoring sessions.',
+    emailClosing: 'Could you let me know your availability?\n\nThank you,',
+    overviewTitle: "Coaching or career mentoring",
+    coachingSummary: "Step back from a management or communication challenge and develop how you handle it at work.",
+    mentoringSummary: "Clarify your target and learn to present your experience to a recruiter or a new contact in a different job market.",
+    mentoringAreas: "Explore career mentoring",
+    coachingTopicsTitle: "Situations we can work on",
+    coachingTopics: [
+      ["Taking charge of a multicultural team", "Clarify expectations, agree ways of working and find your footing in the role."],
+      ["Giving difficult feedback", "Consider how your message might be understood, prepare the conversation and use what happens to refine your approach."],
+      ["Moving a decision forward between headquarters and local teams", "Understand what each group needs and adapt how you communicate and bring people on board."],
+      ["Navigating a career transition", "Clarify your direction in a new role, an international move or a period of change."]
+    ],
+    coachingMethod: "Coaching helps you step back from a situation at work and develop how you respond. Over the course of the programme, we look at the effects of the choices you make in your day-to-day work.",
+    mentoringExample: "If you held a role abroad, for example, we can use a real job description to practise explaining your responsibilities and results in the language of the interview.",
+    topics: {
+      positioning: ['Career positioning', 'Identify the roles you want to target and explain the value you bring to them.'],
+      pitch: ['Professional pitch', 'Develop a short introduction, practise it out loud and tailor it to your audience.'],
+      star: ['Achievements using STAR', 'Structure your examples to show what you did and the results you achieved.'],
+      network: ['Networking strategy', 'Identify who to reach out to and prepare your messages and first conversations.'],
+      interview: ['Mock job interview', 'Practise using a real job description and get specific feedback on your answers.']
+    }
+  },
+  ru: {
+    pageTitle: 'Коучинг и карьерное менторство',
+    pageIntro: "Вы начинаете руководить международной командой или готовитесь к следующему шагу в карьере? Выберите подходящий для вашей ситуации формат работы.",
+    coachingAreas: 'Узнать о коучинге',
+    coachingLabel: 'Профессиональный коучинг',
+    processTitle: 'Как проходит коучинг',
+    formatTitle: "Стоимость и формат коучинга",
+    title: 'Карьерное менторство',
+    intro: "Вы нацелены на новую должность, отрасль или рынок труда? Я делюсь методами и примерами и даю конкретную обратную связь, чтобы вы могли точнее сформулировать, что предлагаете работодателю, и подготовиться к важным для поиска работы разговорам.",
+    fixed: 'Полная программа',
+    perSession: 'за встречу',
+    total: 'Итого',
+    duration: '60 минут на сессию',
+    programmePeriod: 'За 3 месяца',
+    coachingCount: ['сессия', 'сессии', 'сессий'],
+    fixedIntro: 'Программа охватывает основные этапы поиска работы, от выбора цели до подготовки к собеседованию.',
+    chooseFixed: 'Выбрать полную программу',
+    flexible: 'Встречи на выбор',
+    flexibleMeta: 'От 1 встречи',
+    flexibleIntro: 'Составьте программу под свои задачи. Выберите темы, порядок встреч и сколько раз хотите поработать над каждой темой.',
+    start: 'Составить свою программу',
+    subjects: 'Выберите встречи',
+    add: 'Добавить',
+    addSubject: 'Добавить встречу — ',
+    cart: 'Ваш выбор',
+    viewCart: 'Посмотреть выбранное',
+    count: ['встреча', 'встречи', 'встреч'],
+    empty: 'Чтобы начать, добавьте встречу.',
+    full: 'Полная программа',
+    custom: 'Встречи на выбор',
+    edit: 'Вернуться к своему выбору',
+    earlier: 'Переместить встречу вверх',
+    later: 'Переместить встречу вниз',
+    remove: 'Удалить встречу',
+    send: 'Отправить список по почте',
+    sendHint: 'Откроется черновик письма со списком встреч и общей стоимостью. Затем мы согласуем даты.',
+    book: 'Записаться на бесплатную встречу',
+    emailSubject: 'Мой выбор встреч по карьерному менторству',
+    emailOpening: 'Здравствуйте, Юлия!\n\nЯ хочу обсудить с вами следующие встречи по карьерному менторству.',
+    emailClosing: 'Подскажите, пожалуйста, возможные даты.\n\nСпасибо!',
+    overviewTitle: "Коучинг или карьерное менторство",
+    coachingSummary: "Посмотрите со стороны на сложную ситуацию в управлении или общении и найдите способ действовать по-новому.",
+    mentoringSummary: "Определите карьерную цель и научитесь убедительно рассказывать о своём опыте на новом рынке труда.",
+    mentoringAreas: "Узнать о менторстве",
+    coachingTopicsTitle: "С какими ситуациями можно работать",
+    coachingTopics: [
+      ["Вступление в роль руководителя международной команды", "Прояснить ожидания, договориться об общих принципах работы и найти свой стиль руководства."],
+      ["Сложный разговор с сотрудником", "Подумать, как собеседник может понять вашу обратную связь, подготовиться к разговору и затем скорректировать свой подход."],
+      ["Согласование решений между головным офисом и местными командами", "Понять ожидания каждой стороны и выстроить общение так, чтобы продвинуть решение."],
+      ["Профессиональные перемены", "Определиться с дальнейшим направлением при смене роли, переезде в другую страну или в период перемен."]
+    ],
+    coachingMethod: "Коучинг помогает взглянуть на рабочую ситуацию со стороны и найти новые способы действий. На протяжении программы мы обсуждаем, как ваши решения меняют повседневную работу.",
+    mentoringExample: "Например, если вы занимали руководящую должность за рубежом, мы можем взять реальную вакансию и потренироваться рассказывать о ваших обязанностях и результатах на языке предстоящего собеседования.",
+    topics: {
+      positioning: ['Профессиональное позиционирование', 'Определить целевые должности и сформулировать, чем ваш опыт может быть полезен работодателю.'],
+      pitch: ['Самопрезентация', 'Подготовить короткий рассказ о себе, проговорить его вслух и адаптировать под собеседника.'],
+      star: ['Достижения по методу STAR', 'Выстроить примеры так, чтобы были понятны ваш личный вклад и полученные результаты.'],
+      network: ['Профессиональные связи', 'Определить, с кем стоит связаться, подготовить сообщения и вопросы для первых разговоров.'],
+      interview: ['Репетиция собеседования', 'Потренироваться на примере реальной вакансии и получить конкретную обратную связь по ответам.']
+    }
+  }
+};
+
+const MENTORING_STORAGE = 'yulia-jacques-mentoring-v1';
+const FIXED_SESSIONS = ['positioning', 'star', 'pitch', 'network', 'interview'];
+const sessionPlural = new Intl.PluralRules('ru');
+let mentoringSelection = [];
+let mentoringMode = 'custom';
+
+if (PAGE === 'coaching') {
+  try {
+    const saved = JSON.parse(localStorage.getItem(MENTORING_STORAGE));
+    if (Array.isArray(saved?.sessions)) {
+      mentoringSelection = saved.sessions.filter(id => Object.hasOwn(MENTORING.fr.topics, id));
+    }
+    if (saved?.mode === 'fixed') mentoringMode = 'fixed';
+  } catch {
+    // The composer also works when storage is unavailable.
+  }
+}
+
+function sessionCount(count, words) {
+  const index = language === 'ru'
+    ? {one: 0, few: 1, many: 2, other: 2}[sessionPlural.select(count)]
+    : Number(count !== 1);
+  return `${count} ${words[index]}`;
+}
+
+function mentoringSection(copy) {
+  return `<section class="mentoring" id="mentorat" aria-labelledby="mentoring-title">
+    <div class="mentoring-heading">
+      <h2 id="mentoring-title">${copy.title}</h2>
+      <p>${copy.intro}</p>
+      <p>${copy.mentoringExample}</p>
+    </div>
+    <div class="mentoring-plans">
+      <article class="mentoring-plan">
+        <p class="mentoring-meta">${sessionCount(FIXED_SESSIONS.length, copy.count)}</p>
+        <h3>${copy.fixed}</h3>
+        <p class="offer-price">${formatPrice(FIXED_SESSIONS.length * MENTORING_PACKAGE_SESSION_PRICE)} <span>${formatPrice(MENTORING_PACKAGE_SESSION_PRICE)} ${copy.perSession}</span></p>
+        <p>${copy.fixedIntro}</p>
+        <ol>${FIXED_SESSIONS.map(id => `<li>${copy.topics[id][0]}</li>`).join('')}</ol>
+        <button type="button" class="btn btn-secondary" data-mentor-action="fixed">${copy.chooseFixed}</button>
+      </article>
+      <article class="mentoring-plan mentoring-plan--custom">
+        <p class="mentoring-meta">${copy.flexibleMeta}</p>
+        <h3>${copy.flexible}</h3>
+        <p class="offer-price">${formatPrice(MENTORING_CUSTOM_SESSION_PRICE)} <span>${copy.perSession}</span></p>
+        <p>${copy.flexibleIntro}</p>
+        <button type="button" class="btn" data-mentor-action="compose">${copy.start} <span aria-hidden="true">↓</span></button>
+      </article>
+    </div>
+    <div class="mentoring-builder" id="mentorat-a-la-carte">
+      <div class="mentoring-catalogue">
+        <div class="mentoring-catalogue-head">
+          <h3 tabindex="-1" id="mentoring-topics">${copy.subjects}</h3>
+          <a class="mentoring-cart-link" href="#mentoring-cart">${copy.viewCart} <span id="mentoring-cart-link-count" aria-hidden="true"></span> <span aria-hidden="true">↓</span></a>
+        </div>
+        <ul aria-labelledby="mentoring-topics">${Object.entries(copy.topics).map(([id, [name, description]]) => `
+          <li class="mentoring-topic">
+            <div><h4>${name}</h4><p>${description}</p></div>
+            <button type="button" class="btn btn-secondary" data-mentor-action="add" data-topic="${id}" aria-label="${e(copy.addSubject + name)}"><span aria-hidden="true">+</span> ${copy.add}</button>
+          </li>`).join('')}</ul>
+      </div>
+      <aside class="mentoring-cart" id="mentoring-cart" aria-labelledby="mentoring-cart-title">
+        <div class="mentoring-cart-head">
+          <h3 id="mentoring-cart-title" tabindex="-1">${copy.cart}</h3>
+          <span class="mentoring-count" id="mentoring-count"></span>
+        </div>
+        <div id="mentoring-cart-content"></div>
+        <p class="mentoring-total" role="status"><span>${copy.total}</span><strong id="mentoring-total"></strong></p>
+        <div id="mentoring-cart-checkout"></div>
+        <a class="mentoring-call" href="${urlFor('contact', 'booking')}">${copy.book} <span aria-hidden="true">↗</span></a>
+      </aside>
+    </div>
+  </section>`;
+}
+
+function renderMentoringCart() {
+  const copy = MENTORING[language];
+  const fixed = mentoringMode === 'fixed';
+  const sessions = fixed ? FIXED_SESSIONS : mentoringSelection;
+  const count = sessionCount(sessions.length, copy.count);
+  const rate = fixed ? MENTORING_PACKAGE_SESSION_PRICE : MENTORING_CUSTOM_SESSION_PRICE;
+  const total = formatPrice(sessions.length * rate);
+  $('#mentoring-count').textContent = count;
+  $('#mentoring-total').textContent = total;
+  $('#mentoring-cart-link-count').textContent = `(${sessions.length})`;
+
+  const items = sessions.map((id, index) => {
+    const [name] = copy.topics[id];
+    const controls = [
+      ['up', '↑', copy.earlier, index === 0],
+      ['down', '↓', copy.later, index === sessions.length - 1],
+      ['remove', '×', copy.remove, false]
+    ];
+    return `<li><span>${name}</span>${fixed ? '' : `<div class="mentoring-row-actions">
+      ${controls.map(([action, symbol, label, disabled]) => `
+        <button type="button" data-mentor-action="${action}" data-index="${index}" ${disabled ? 'disabled' : ''}
+          aria-label="${e(label + ' ' + (index + 1) + ' — ' + name)}" title="${e(label)}">${symbol}</button>`).join('')}
+    </div>`}</li>`;
+  }).join('');
+
+  if (!sessions.length) {
+    $('#mentoring-cart-content').innerHTML = `<p class="mentoring-empty">${copy.empty}</p>`;
+    $('#mentoring-cart-checkout').innerHTML = '';
+    return;
+  }
+
+  const format = fixed ? copy.full : copy.custom;
+  const list = sessions.map((id, index) => `${index + 1}. ${copy.topics[id][0]}`).join('\n');
+  const unitPrice = `${formatPrice(rate)} ${copy.perSession}`;
+  const body = `${copy.emailOpening}\n\n${copy.title} — ${format} · ${count} · ${unitPrice}\n${list}\n\n${copy.total} — ${total}\n\n${copy.emailClosing}`;
+  const email = `mailto:coach@yuliajacques.com?subject=${encodeURIComponent(copy.emailSubject)}&amp;body=${encodeURIComponent(body)}`;
+  $('#mentoring-cart-content').innerHTML = `<p class="mentoring-cart-format">${format} · ${unitPrice}</p>
+    <ol class="mentoring-cart-list">${items}</ol>
+    ${fixed ? `<button type="button" class="mentoring-text-button" data-mentor-action="custom">${copy.edit}</button>` : ''}`;
+  $('#mentoring-cart-checkout').innerHTML = `<a class="btn mentoring-send" href="${email}">${copy.send}</a>
+    <p class="mentoring-send-hint">${copy.sendHint}</p>`;
+}
+
+function setupMentoring() {
+  const section = $('#mentorat');
+  if (!section) return;
+  renderMentoringCart();
+
+  section.addEventListener('click', event => {
+    const button = event.target.closest('[data-mentor-action]');
+    if (!button) return;
+    const action = button.dataset.mentorAction;
+    const index = Number(button.dataset.index);
+    let focusTarget;
+
+    switch (action) {
+      case 'fixed':
+        mentoringMode = 'fixed';
+        focusTarget = '#mentoring-cart-title';
+        break;
+      case 'compose':
+      case 'custom':
+        mentoringMode = 'custom';
+        focusTarget = '#mentoring-topics';
+        break;
+      case 'add':
+        mentoringMode = 'custom';
+        mentoringSelection.push(button.dataset.topic);
+        break;
+      case 'remove':
+        mentoringSelection.splice(index, 1);
+        focusTarget = mentoringSelection.length
+          ? `[data-mentor-action="remove"][data-index="${Math.min(index, mentoringSelection.length - 1)}"]`
+          : '#mentoring-cart-title';
+        break;
+      case 'up':
+      case 'down': {
+        const next = index + (action === 'up' ? -1 : 1);
+        [mentoringSelection[index], mentoringSelection[next]] = [mentoringSelection[next], mentoringSelection[index]];
+        focusTarget = `[data-mentor-action="${action}"][data-index="${next}"]:not(:disabled)`;
+        break;
+      }
+    }
+
+    try {
+      localStorage.setItem(MENTORING_STORAGE, JSON.stringify({
+        mode: mentoringMode,
+        sessions: mentoringSelection
+      }));
+    } catch {
+      // The current selection is still available for this visit.
+    }
+    renderMentoringCart();
+
+    if (focusTarget) {
+      const destination = $(focusTarget) ?? $(
+        `[data-mentor-action="remove"][data-index="${index + (action === 'up' ? -1 : 1)}"]`
+      );
+      destination?.focus({preventScroll: true});
+      if (['fixed', 'compose', 'custom'].includes(action)) {
+        destination?.scrollIntoView({block: 'start'});
+      }
+    }
+  });
+}
+
+function offerOverview(copy, onHome = false) {
+  const offers = [
+    {
+      title: copy.coachingLabel,
+      summary: copy.coachingSummary,
+      label: copy.coachingAreas,
+      anchor: 'areas'
+    },
+    {
+      title: copy.title,
+      summary: copy.mentoringSummary,
+      label: copy.mentoringAreas,
+      anchor: 'mentorat'
+    }
+  ];
+  return `<section class="offer-overview"${onHome ? ' aria-labelledby="offer-overview-title"' : ''}>
+    <div class="wrap">
+      ${onHome ? `<h2 id="offer-overview-title">${copy.overviewTitle}</h2>` : ''}
+      <div class="offer-overview-grid">
+        ${offers.map(({title, summary, label, anchor}) => `<article class="offer-overview-card">
+          ${onHome ? `<h3>${title}</h3>` : `<h2>${title}</h2>`}
+          <p>${summary}</p>
+          <a class="btn btn-secondary" href="${onHome ? urlFor('coaching', anchor) : '#' + anchor}">
+            ${label} <span aria-hidden="true">${onHome ? '↗' : '↓'}</span>
+          </a>
+        </article>`).join('')}
+      </div>
+    </div>
+  </section>`;
+}
+
+function coachingPage(t, c) {
+  const copy = MENTORING[language];
+  return `<div class="multipage-content editorial-coaching">
+    <section class="coaching-intro" id="offers"><div class="wrap coaching-intro-grid">
+      <div><h1>${copy.pageTitle}</h1><div class="coaching-intro-rule"></div></div>
+      <div class="coaching-intro-aside"><p>${copy.pageIntro}</p><p class="coaching-language-notice">${c.langCoachingNote}</p></div>
+    </div></section>
+    ${offerOverview(copy)}
+    <section id="areas" class="coaching-offers coaching-specialty" aria-labelledby="coaching-specialty-title">
+      <div class="wrap">
+        <div class="coaching-specialty-heading">
+          <h2 id="coaching-specialty-title">${copy.coachingLabel}</h2>
+          <p>${copy.coachingMethod}</p>
+          <a class="btn btn-secondary" href="#format">${t.pricingNavCta} <span aria-hidden="true">↓</span></a>
+        </div>
+        <h3 class="coaching-topics-title">${copy.coachingTopicsTitle}</h3>
+        <div class="coaching-topics">
+          ${copy.coachingTopics.map(([title, description]) => `<article>
+            <h4>${title}</h4><p>${description}</p>
+          </article>`).join('')}
+        </div>
+      </div>
+    </section>
+    <section class="coaching-process" id="process" aria-labelledby="coaching-process-title">
+      <div class="wrap">
+        <h3 id="coaching-process-title">${copy.processTitle}</h3>
+        <div class="coaching-process-grid">${t.steps.map(([, title, description]) => `<article class="coaching-process-step">
+          <h4>${title}</h4><p>${description}</p>
+        </article>`).join('')}</div>
+      </div>
+    </section>
+    ${coachingFees(t, copy)}
+    <div class="mentoring-wrap"><div class="wrap">${mentoringSection(copy)}</div></div>
+    <section class="coaching-cta">
+      <div class="wrap coaching-cta-inner">
+        <div><h2>${t.pricingSectionDiscoveryTitle}</h2><p>${t.pricingSectionDiscoveryMeta}</p><p>${t.offersNote}</p></div>
+        <a class="btn" href="${urlFor('contact', 'booking')}">${c.book} &nbsp;↗</a>
+      </div>
+    </section>
+  </div>`;
+}
+
+function coachingFees(t, copy) {
+  const count = COACHING_PROGRAMME_SESSIONS;
+  return `<section class="coaching-fees" id="format" aria-labelledby="coaching-fees-title">
+    <div class="wrap coaching-fees-layout">
+      <h3 id="coaching-fees-title">${copy.formatTitle}</h3>
+      <article class="editorial-fee">
+        <h4>${t.pricingSectionPackTitle}</h4>
+        <p class="offer-price">${formatPrice(count * COACHING_SESSION_PRICE)}</p>
+        <p class="fee-meta">${copy.programmePeriod} · ${sessionCount(count, copy.coachingCount ?? copy.count)} · ${copy.duration}</p>
+        <p>${t.pricingSectionPackBody}</p>
+        <div class="fee-bottom"><a class="btn btn-secondary" href="${urlFor('contact', 'booking')}">${t.bookingHeroCta} <span aria-hidden="true">↗</span></a></div>
+      </article>
+    </div>
+  </section>`;
+}
+
+function pricingPage(t,c){const displayPrice=formatPrice(COACHING_PROGRAMME_SESSIONS * COACHING_SESSION_PRICE);return `<div class="multipage-content"><section id="pricing" class="section pricing-section"><div class="wrap">
   <div class="eyebrow">${t.pricingK}</div>
   <div class="pricing-header"><h1 class="section-primary-title" style="margin:17px 0 0">${t.pricingTitle}</h1><p>${t.pricingLead}</p></div>
   <div class="pricing-grid">
@@ -949,7 +1292,7 @@ function pricingPage(t,c){const displayPrice=PACKAGE_PRICE.trim()?e(PACKAGE_PRIC
       <div class="pricing-card-bottom"><a class="btn" href="${urlFor('contact','booking')}">${t.pricingFirstCta} &nbsp;↗</a></div>
     </article>
     <article class="pricing-card pricing-card--programme"><div class="pricing-card-top"><span class="pricing-number">${t.pricingSecondK}</span><span class="pricing-price">${displayPrice}</span></div>
-      <h3>${t.pricingSecondTitle}</h3><div class="pricing-duration"><strong>${t.pricingSecondMetric}</strong><span>${t.pricingSecondMeta}</span></div>
+      <h3>${t.pricingSecondTitle}</h3><div class="pricing-duration"><strong>${t.pricingSecondMetric}</strong><span>${t.pricingSecondMeta} · ${MENTORING[language].programmePeriod}</span></div>
       <p class="pricing-description">${t.pricingSecondBody}</p><ul class="pricing-inclusions">${t.pricingInclusions.map(v=>`<li>${v}</li>`).join('')}</ul>
       <div class="pricing-card-bottom"><a class="btn btn-secondary" href="${urlFor('contact','booking')}">${t.pricingSecondCta} &nbsp;↗</a></div>
     </article>
@@ -986,7 +1329,7 @@ function setupBooking(){
 
 function render(){
  const t=TEXT[language],c=HOME[language];document.documentElement.lang=language;
- document.querySelector('meta[name="description"]').setAttribute('content', c.meta);
+ document.querySelector('meta[name="description"]').setAttribute('content', PAGE === 'coaching' ? MENTORING[language].pageIntro : c.meta);
  let currentTitle = ({home:c.homeNav,about:c.pageAbout,coaching:c.pageCoaching,tarifs:c.pageCoaching,contact:c.pageContact})[PAGE];
  document.title = 'Yulia Jacques | '+currentTitle;
  const element= document.getElementById('app');
@@ -997,6 +1340,7 @@ function render(){
  document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{if(language===b.dataset.lang)return;language=b.dataset.lang;const next=urlFor(PAGE)+(location.hash||'');try{history.replaceState({},'',next)}catch(error){} render()}));
  const menu=$('#menu');menu?.addEventListener('click',()=>{const nav=$('#nav');const expanded=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(expanded))});
  setupBooking();
+ setupMentoring();
  if(location.hash){const target=document.getElementById(location.hash.slice(1));if(target)requestAnimationFrame(()=>target.scrollIntoView({block:'start'}))}
 }
 render();

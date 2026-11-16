@@ -507,22 +507,9 @@ body[data-page="home"] .hero-image-card img{height:auto;width:100%;max-height:57
 .editorial-coaching .coaching-intro-aside{border-left:1px solid #D5C8BD;padding-left:29px}
 .editorial-coaching .coaching-intro-aside p{font-size:17px;line-height:1.85;color:#526675;margin-bottom:23px}
 .editorial-coaching .coaching-offers{padding:32px 0 67px;background:#FCFBF8;scroll-margin-top:87px}
-.editorial-coaching .editorial-offer{display:grid;grid-template-columns:285px minmax(0,1fr);gap:67px;padding:66px 0 71px;border-bottom:1px solid #CBD5D8}
-.editorial-coaching .editorial-offer:first-child{border-top:1px solid #CBD5D8}
-.editorial-coaching .editorial-offer-no{font:italic 76px/1.1 Georgia,serif;display:block;color:#B88D7B;letter-spacing:-.07em;margin-bottom:12px}
-.editorial-coaching .editorial-offer-head .eyebrow{font-size:10px;margin-bottom:13px}
-.editorial-coaching .editorial-offer h2{font:400 clamp(32px,3.45vw,46px)/1.14 Georgia,serif;color:#1B3244;letter-spacing:-.046em;margin:0}
-.editorial-coaching .editorial-offer-intro{font:400 24px/1.46 Georgia,serif;color:#234456;margin-bottom:34px}
-.editorial-coaching .editorial-offer-detail{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 38px}
-.editorial-coaching .editorial-offer-sub.wide{grid-column:1/-1}
-.editorial-coaching .editorial-offer-sub h3{font:750 11px/1.5 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#A56A50;margin:0 0 13px}
-.editorial-coaching .editorial-offer-sub p{font-size:14px;line-height:1.85;color:#536675;margin:0}
 .editorial-coaching .coaching-process{padding:91px 0 84px;background:#E9F1F3;scroll-margin-top:88px}
-.editorial-coaching .coaching-process h2{font-size:clamp(34px,3.9vw,49px);color:#1B3244;margin:14px 0 37px}
 .editorial-coaching .coaching-process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
 .editorial-coaching .coaching-process-step{border-top:2px solid #BC795A;padding:19px 20px 0 0}
-.editorial-coaching .coaching-step-no{display:block;font:italic 31px/1.2 Georgia,serif;color:#B16E50;margin-bottom:20px}
-.editorial-coaching .coaching-process-step h3{font:400 25px/1.2 Georgia,serif;color:#1B3244;margin-bottom:16px}
 .editorial-coaching .coaching-process-step p{font-size:13.5px;line-height:1.83;color:#4D6471}
 .editorial-coaching .coaching-cta{padding:34px 0;background:#244A5B;color:white}
 .editorial-coaching .coaching-cta-inner{display:flex;justify-content:space-between;gap:28px;align-items:center}
@@ -530,13 +517,7 @@ body[data-page="home"] .hero-image-card img{height:auto;width:100%;max-height:57
 .editorial-coaching .coaching-cta p{color:#D7E6EA;font-size:14px;line-height:1.75;max-width:680px;margin:0}
 .editorial-coaching .coaching-cta .btn{background:#E6AF8E;border-color:#E6AF8E;color:#163345;flex-shrink:0}
 .editorial-coaching .coaching-fees{padding:93px 0 104px;background:#F8F6F2;scroll-margin-top:88px}
-.editorial-coaching .coaching-fees-intro{max-width:790px;margin:15px 0 38px}
-.editorial-coaching .coaching-fees-intro h2{font-size:clamp(34px,3.7vw,49px);color:#1B3244;margin:0 0 17px}
-.editorial-coaching .coaching-fees-intro p{font-size:15px;line-height:1.8;max-width:705px}
-.editorial-coaching .coaching-fees-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:23px}
-.editorial-coaching .editorial-fee{padding:36px;border:1px solid #D6E1E5;background:white;display:flex;flex-direction:column;min-height:340px}
-.editorial-coaching .editorial-fee:nth-child(2){border-top:4px solid #BE7655}
-.editorial-coaching .editorial-fee h3{font:400 33px/1.2 Georgia,serif;color:#1B3244;margin:18px 0 15px}
+.editorial-coaching .editorial-fee{border:1px solid #D6E1E5;background:white}
 .editorial-coaching .editorial-fee .fee-meta{font-size:12.5px;color:#6C8390;font-weight:690;margin:0 0 18px}
 .editorial-coaching .editorial-fee p{font-size:14px;line-height:1.8;color:#536675}
 .editorial-coaching .editorial-fee .fee-bottom{margin-top:auto;padding-top:25px}
@@ -566,7 +547,6 @@ body[data-page="home"] .hero-image-card img{height:auto;width:100%;max-height:57
 .footer-redesign .footer-social-link{border-color:#657F8B;color:white;background:#29465A}
 .footer-redesign .footer-social-link:hover{background:#A7654E;border-color:#D79A78;color:white}
 @media(max-width:1040px){
- .editorial-coaching .editorial-offer{grid-template-columns:220px minmax(0,1fr);gap:38px}
  .head{gap:10px}
  .main-nav{gap:15px}
 }
@@ -610,19 +590,11 @@ body[data-page="home"] .hero-image-card img{height:auto;width:100%;max-height:57
  .editorial-coaching .coaching-intro h1{font-size:clamp(42px,9vw,57px)}
  .editorial-coaching .coaching-intro-aside{border-left:none;border-top:1px solid #D5C8BD;padding:21px 0 0}
  .editorial-coaching .coaching-offers{padding:24px 0 55px}
- .editorial-coaching .editorial-offer{grid-template-columns:1fr;gap:17px;padding:43px 0 48px}
- .editorial-coaching .editorial-offer-no{font-size:55px;margin-bottom:3px}
- .editorial-coaching .editorial-offer h2{font-size:clamp(32px,7vw,42px)}
- .editorial-coaching .editorial-offer-intro{font-size:21px}
- .editorial-coaching .editorial-offer-detail{grid-template-columns:1fr;gap:22px}
- .editorial-coaching .editorial-offer-sub.wide{grid-column:auto}
  .editorial-coaching .coaching-process{padding:63px 0}
  .editorial-coaching .coaching-process-grid{grid-template-columns:1fr;gap:22px}
  .editorial-coaching .coaching-cta-inner{display:block}
  .editorial-coaching .coaching-cta .btn{margin-top:23px}
  .editorial-coaching .coaching-fees{padding:66px 0}
- .editorial-coaching .coaching-fees-grid{grid-template-columns:1fr}
- .editorial-coaching .editorial-fee{min-height:0;padding:28px}
  .booking-only-page .booking-intro{padding:25px 23px}
  .booking-only-page .booking-page-heading{text-align:left}
  .booking-only-page .booking-page-heading h1{font-size:40px}
@@ -689,3 +661,445 @@ body[data-page="home"] .hero-multipage .hero-languages-expl{font-size:12px;color
 .booking-only-page .google-booking-panel{min-height:420px}
 .booking-only-page .google-booking-button{max-width:100%;text-align:center}
 @media(max-width:720px){.booking-only-page .booking-language-guide{font-size:12.5px}.booking-only-page .google-booking-panel{min-height:330px}}
+
+/* Career mentoring offers and session selection */
+.mentoring {
+  padding: clamp(44px, 6vw, 74px) 0 8px;
+  scroll-margin-top: 85px;
+}
+
+.mentoring-heading {
+  max-width: 730px;
+  margin-bottom: 30px;
+}
+
+.mentoring-heading h2 {
+  color: #1b3244;
+  font-size: clamp(34px, 4.2vw, 54px);
+  margin-bottom: 14px;
+}
+
+.mentoring-heading p {
+  color: #4d6471;
+  font-size: 16px;
+}
+
+.mentoring-plans,
+.mentoring-builder {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.mentoring-plan,
+.mentoring-catalogue,
+.mentoring-cart {
+  background: #fff;
+  border: 1px solid #d5e0e3;
+  padding: clamp(19px, 3vw, 32px);
+}
+
+.mentoring-plan {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.mentoring-plan--custom {
+  background: #e9f1f3;
+  border-top: 3px solid #ae6a4c;
+}
+
+.mentoring-plan .mentoring-meta,
+.mentoring-cart-format {
+  color: #85503c;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 9px;
+}
+
+.mentoring h3 {
+  font: 400 clamp(25px, 3vw, 33px)/1.18 var(--serif);
+  color: #1b3244;
+  margin: 0 0 12px;
+}
+
+.mentoring-plan p,
+.mentoring-plan ol,
+.mentoring-topic p {
+  font-size: 14px;
+  color: #4d6471;
+}
+
+.mentoring-plan ol {
+  margin: 0 0 23px;
+  padding-left: 21px;
+}
+
+.mentoring-plan li + li {
+  margin-top: 5px;
+}
+
+.mentoring-plan .btn {
+  margin-top: auto;
+  text-align: center;
+  gap: 7px;
+}
+
+.mentoring-builder {
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  align-items: start;
+  margin-top: 22px;
+}
+
+.mentoring-catalogue-head,
+.mentoring-cart-head {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 14px;
+  margin-bottom: 17px;
+}
+
+.mentoring-catalogue-head h3,
+.mentoring-cart-head h3 {
+  font-size: clamp(23px, 2.7vw, 30px);
+  margin: 0;
+}
+
+.mentoring-cart,
+#mentoring-topics,
+#mentoring-cart-title {
+  scroll-margin-top: 98px;
+}
+
+.mentoring-catalogue ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.mentoring-topic,
+.mentoring-cart-list li {
+  border-top: 1px solid #d5e0e3;
+  padding: 12px 0;
+}
+
+.mentoring-topic {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.mentoring-topic:last-child {
+  padding-bottom: 0;
+}
+
+.mentoring-topic h4 {
+  margin: 0 0 4px;
+  font-size: 15px;
+  line-height: 1.35;
+  color: #1b3244;
+}
+
+.mentoring-topic p {
+  font-size: 13px;
+  line-height: 1.55;
+  margin: 0;
+}
+
+.mentoring-topic .btn {
+  flex-shrink: 0;
+  min-height: 44px;
+  padding: 6px 10px;
+  gap: 4px;
+}
+
+.mentoring-cart {
+  background: #f1f5f6;
+}
+
+.mentoring-count {
+  color: #244a5b;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.mentoring-empty {
+  padding: 18px 0 8px;
+  border-top: 1px solid #d5e0e3;
+}
+
+.mentoring-cart-list {
+  padding-left: 24px;
+  margin: 0 0 17px;
+}
+
+.mentoring-cart-list li {
+  padding-left: 3px;
+  font-size: 14px;
+  color: #1b3244;
+}
+
+.mentoring-row-actions {
+  display: flex;
+  gap: 5px;
+  margin-top: 6px;
+}
+
+.mentoring-row-actions button {
+  min-width: 40px;
+  min-height: 40px;
+  border: 1px solid #a1b0b9;
+  border-radius: 3px;
+  background: #fff;
+  color: #243c4e;
+  cursor: pointer;
+}
+
+.mentoring-row-actions button:disabled {
+  opacity: .42;
+  cursor: default;
+}
+
+.mentoring-row-actions button:not(:disabled):hover {
+  background: #e2ebee;
+  border-color: #718996;
+}
+
+.mentoring-text-button,
+.mentoring-call,
+.mentoring-cart-link {
+  color: #244a5b;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.mentoring-text-button {
+  display: block;
+  border: 0;
+  padding: 0;
+  margin-bottom: 14px;
+  background: none;
+  cursor: pointer;
+}
+
+.mentoring-cart-link {
+  display: none;
+}
+
+.mentoring-send {
+  width: 100%;
+  text-align: center;
+}
+
+.mentoring-send-hint {
+  margin: 9px 0 15px;
+  color: #4d6471;
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+@media (max-width: 780px) {
+  .mentoring-builder {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mentoring-cart-link {
+    display: inline;
+  }
+}
+
+@media (max-width: 620px) {
+  .mentoring-plans {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.mentoring-plan .offer-price,
+.editorial-coaching .coaching-fees .offer-price {
+  color: #1b3244;
+  font: 400 clamp(28px, 3vw, 38px)/1.2 var(--serif);
+  margin: 0 0 16px;
+}
+
+.offer-price span {
+  font: 650 13px/1.4 var(--sans);
+  color: #4d6471;
+}
+
+.mentoring-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  border-top: 1px solid #bacdd3;
+  padding-top: 12px;
+  margin: 0 0 16px;
+  font-weight: 700;
+  color: #1b3244;
+}
+
+.mentoring-total strong {
+  font: 400 29px/1.2 var(--serif);
+}
+
+/* Overview and concrete coaching situations */
+.offer-overview {
+  padding: clamp(36px, 5vw, 67px) 0;
+  background: #fff;
+  border-bottom: 1px solid #dce5e7;
+}
+
+.offer-overview h2 {
+  color: #1b3244;
+}
+
+.offer-overview > .wrap > h2,
+.coaching-specialty-heading h2 {
+  font-size: clamp(32px, 4vw, 48px);
+  margin-bottom: 21px;
+}
+
+.offer-overview-grid,
+.coaching-topics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.offer-overview-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(21px, 3.5vw, 39px);
+  background: #f5f1ec;
+  border: 1px solid #e1d7ce;
+}
+
+.offer-overview-card:nth-child(2) {
+  background: #e9f1f3;
+  border-color: #d5e0e3;
+}
+
+.offer-overview-card h2,
+.offer-overview-card h3,
+.editorial-coaching .coaching-process h3,
+.editorial-coaching .coaching-fees-layout h3 {
+  color: #1b3244;
+  font: 400 clamp(28px, 3.3vw, 41px)/1.17 var(--serif);
+  margin: 0 0 14px;
+}
+
+.offer-overview-card p {
+  color: #4d6471;
+  margin-bottom: 22px;
+}
+
+.offer-overview-card .btn,
+.coaching-specialty-heading .btn,
+.coaching-fees-layout .btn {
+  gap: 8px;
+}
+
+.offer-overview-card .btn {
+  margin-top: auto;
+}
+
+.editorial-coaching .coaching-specialty {
+  padding: clamp(46px, 7vw, 87px) 0;
+}
+
+.coaching-specialty-heading {
+  max-width: 725px;
+  margin-bottom: 38px;
+}
+
+.coaching-specialty-heading p,
+.coaching-topics p {
+  color: #4d6471;
+}
+
+.coaching-topics-title {
+  margin-bottom: 15px;
+  color: #1b3244;
+  font-size: 23px;
+}
+
+.coaching-topics article {
+  border-top: 1px solid #bdcdd2;
+  padding: 15px 0 0;
+}
+
+.coaching-topics h4,
+.editorial-coaching .coaching-process-step h4 {
+  font: 400 22px/1.3 var(--serif);
+  color: #1b3244;
+  margin: 0 0 9px;
+}
+
+.coaching-topics p,
+.editorial-coaching .coaching-process-step p {
+  margin: 0;
+}
+
+.editorial-coaching .coaching-process {
+  padding: clamp(40px, 6vw, 72px) 0;
+}
+
+.editorial-coaching .coaching-process h3 {
+  margin-bottom: 24px;
+}
+
+.editorial-coaching .coaching-fees {
+  padding: clamp(40px, 6vw, 72px) 0;
+}
+
+.coaching-fees-layout {
+  display: grid;
+  grid-template-columns: minmax(0, .75fr) minmax(0, 1.25fr);
+  align-items: start;
+  gap: 16px 34px;
+}
+
+.editorial-coaching .coaching-fees-layout .editorial-fee {
+  min-height: 0;
+  padding: clamp(22px, 3.3vw, 36px);
+}
+
+.coaching-fees-layout .editorial-fee h4 {
+  margin: 0 0 13px;
+  font: 400 24px/1.2 var(--serif);
+  color: #1b3244;
+}
+
+.coaching-fees-layout .editorial-fee .fee-meta {
+  color: #4d6471;
+}
+
+.coaching-fees-layout .editorial-fee .fee-bottom {
+  padding-top: 7px;
+}
+
+.mentoring-wrap {
+  background: #fcfbf8;
+  padding-bottom: clamp(35px, 6vw, 70px);
+}
+
+@media (max-width: 680px) {
+  .offer-overview-grid,
+  .coaching-topics,
+  .coaching-fees-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  body[data-page="home"] .hero-multipage h1,
+  .editorial-coaching .coaching-intro h1 {
+    overflow-wrap: break-word;
+  }
+}
