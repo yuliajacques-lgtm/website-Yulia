@@ -240,8 +240,8 @@ const TEXT=
     "statementK": "The perspective I bring",
     "statementQuote": "Moving to France changed the way I looked at my own professional experience.",
     "statementText": "I had to get to know a different professional culture and build a network in a new country. This experience continues to shape the way I understand the challenges people face when their work or circumstances change.",
-    "aboutK": "About",
-    "aboutTitle": "My international career, from education to coaching",
+    "aboutK": "",
+    "aboutTitle": "About Me",
     "aboutIntro": "My career has developed in international education: first in teaching and academic leadership, then in market development, partnerships and management. Along the way, I have worked with multicultural teams and people from a wide range of professional and personal backgrounds.",
     "aboutPortrait": "A career shaped<br>by different cultures.",
     "aboutPortraitTag": "Space reserved for a professional portrait",
@@ -730,7 +730,7 @@ const HOME=
     "stripBody": "We can get acquainted, talk through your situation and answer your questions before deciding whether you would like to work together.",
     "stripCta": "Choose a time",
     "homeNav": "Home",
-    "aboutNav": "About",
+    "aboutNav": "About Me",
     "coachingNav": "Services",
     "pricingNav": "Fees",
     "contactNav": "Contact",
@@ -739,7 +739,7 @@ const HOME=
     "brandSub": "Coaching & career mentoring",
     "footerText": "Professional coaching and career mentoring in international settings.",
     "meta": "Coaching and career mentoring in English, French and Russian. Managing multicultural teams, cross-cultural communication and career transitions.",
-    "pageAbout": "About me",
+    "pageAbout": "About Me",
     "pageCoaching": "Coaching and career mentoring",
     "pagePricing": "Fees & format",
     "pageContact": "Get in touch",
@@ -796,10 +796,10 @@ const $ = selector => document.querySelector(selector);
 const e = value => String(value).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const ROUTES={home:'index.html',about:'about.html',coaching:'coaching.html',tarifs:'tarifs.html',contact:'contact.html'};
 function urlFor(page,hash=''){return ROUTES[page]+(language==='fr'?'':'?lang='+encodeURIComponent(language))+(hash?'#'+hash:'')}
-const COACHING_SESSION_PRICE = 150;
+const COACHING_SESSION_PRICE = 90;
 const COACHING_PROGRAMME_SESSIONS = 6;
-const MENTORING_PACKAGE_SESSION_PRICE = 160;
-const MENTORING_CUSTOM_SESSION_PRICE = 180;
+const MENTORING_PACKAGE_SESSION_PRICE = 90;
+const MENTORING_CUSTOM_SESSION_PRICE = 100;
 
 function formatPrice(amount) {
   return new Intl.NumberFormat(language, {
@@ -817,7 +817,7 @@ function home(t,c){return `<section class="hero-multipage"><div class="wrap"><di
 function pageHeading(label,headline,description){return `<div class="page-hero page-hero-small"><div class="wrap"><div class="eyebrow">${label}</div><h1>${headline}</h1>${description?`<p class="lead">${description}</p>`:''}</div></div>`}
 function aboutPage(t,c){return `<div class="multipage-content"><section id="about" class="section about-section"><div class="wrap">
   <div class="about-intro-grid"><div>
-   <div class="eyebrow">${t.aboutK}</div><h1 class="about-main-title">${t.aboutTitle}</h1>
+   ${t.aboutK ? `<div class="eyebrow">${t.aboutK}</div>` : ''}<h1 class="about-main-title">${t.aboutTitle}</h1>
    <p class="lead">${t.aboutIntro}</p>
   </div><div class="about-visual about-photo"><img src="assets/yulia-jacques-portrait.jpg" alt="Yulia Jacques" loading="lazy"></div></div>
   <div class="career-panel"><div class="eyebrow">${t.careerEyebrow}</div>
@@ -833,7 +833,7 @@ const MENTORING = {
     pageTitle: 'Coaching et mentorat de carrière',
     pageIntro: "Vous prenez la responsabilité d’une équipe multiculturelle ou préparez votre prochaine étape professionnelle ? Choisissez l’accompagnement qui correspond à votre situation.",
     coachingAreas: 'Découvrir le coaching',
-    coachingLabel: 'Coaching professionnel',
+    coachingLabel: 'Coaching professionnel en contexte international',
     processTitle: 'Comment se déroule le coaching',
     formatTitle: "Tarif et modalités du coaching",
     title: 'Mentorat de carrière',
@@ -869,17 +869,17 @@ const MENTORING = {
     emailOpening: 'Bonjour Yulia,\n\nJe souhaite échanger avec vous à propos de cette sélection de séances de mentorat.',
     emailClosing: 'Pourriez-vous me préciser vos disponibilités ?\n\nMerci,',
     overviewTitle: "Coaching ou mentorat de carrière",
-    coachingSummary: "Prenez du recul sur une situation de management ou de communication et faites évoluer votre façon d’agir au travail.",
+    coachingSummary: "Prenez vos marques à la tête d’une équipe multiculturelle, adaptez votre communication ou clarifiez votre rôle dans une organisation internationale.",
     mentoringSummary: "Précisez votre cible et apprenez à présenter votre expérience à un recruteur ou à un contact sur un nouveau marché.",
     mentoringAreas: "Découvrir le mentorat",
     coachingTopicsTitle: "Les situations que nous pouvons travailler",
     coachingTopics: [
       ["Prendre la direction d’une équipe multiculturelle", "Clarifier vos attentes, construire des repères communs et trouver votre manière de prendre votre place."],
-      ["Donner un feedback délicat", "Explorer comment votre message peut être compris, préparer la conversation puis ajuster votre approche à partir de ce qui s’est passé."],
+      ["Donner un feedback délicat", "Préparer un échange avec un collaborateur qui a d’autres repères en matière de feedback. Après la conversation, revenir sur ce qu’il a compris et ajuster votre façon d’aborder le sujet."],
       ["Faire avancer une décision entre le siège et les équipes locales", "Comprendre les attentes de chacun et faire évoluer votre façon de communiquer et de mobiliser vos interlocuteurs."],
-      ["Traverser une transition professionnelle", "Clarifier votre direction dans un nouveau rôle, une mobilité internationale ou une période de changement."]
+      ["Prendre ses marques après une mobilité internationale", "Clarifier votre rôle dans un nouveau pays et trouver comment vous appuyer sur votre expérience dans une autre culture de travail."]
     ],
-    coachingMethod: "Le coaching vous aide à prendre du recul sur une situation professionnelle et à faire évoluer votre manière d’agir. Nous suivons les effets de vos choix dans votre quotidien, au fil des séances.",
+    coachingMethod: "Dans une équipe internationale, chacun peut avoir des attentes différentes sur la manière de décider, de donner du feedback ou d’exprimer un désaccord. Nous partons d’une situation que vous vivez pour comprendre ce qui se joue. Entre les séances, vous essayez une autre façon d’agir, puis nous examinons ce qui a changé dans votre quotidien.",
     mentoringExample: "Par exemple, vous avez exercé des responsabilités à l’étranger. À partir d’une offre réelle, nous simulons un entretien dans la langue prévue et travaillons la façon d’expliquer vos responsabilités et vos résultats.",
     topics: {
       positioning: ['Positionnement professionnel', 'Définir les postes à cibler et formuler ce que votre expérience peut apporter.'],
@@ -893,7 +893,7 @@ const MENTORING = {
     pageTitle: 'Coaching and career mentoring',
     pageIntro: "Are you stepping into leadership of a multicultural team or preparing for your next career move? Choose the support that fits your situation.",
     coachingAreas: 'Explore coaching',
-    coachingLabel: 'Professional coaching',
+    coachingLabel: 'Professional coaching in international settings',
     processTitle: 'How coaching works',
     formatTitle: "Coaching fee and format",
     title: 'Career mentoring',
@@ -929,17 +929,17 @@ const MENTORING = {
     emailOpening: 'Hi Yulia,\n\nI’d like to discuss the following career mentoring sessions.',
     emailClosing: 'Could you let me know your availability?\n\nThank you,',
     overviewTitle: "Coaching or career mentoring",
-    coachingSummary: "Step back from a management or communication challenge and develop how you handle it at work.",
+    coachingSummary: "Find your footing as the leader of a multicultural team, adapt how you communicate or clarify your role in an international organisation.",
     mentoringSummary: "Clarify your target and learn to present your experience to a recruiter or a new contact in a different job market.",
     mentoringAreas: "Explore career mentoring",
     coachingTopicsTitle: "Situations we can work on",
     coachingTopics: [
       ["Taking charge of a multicultural team", "Clarify expectations, agree ways of working and find your footing in the role."],
-      ["Giving difficult feedback", "Consider how your message might be understood, prepare the conversation and use what happens to refine your approach."],
+      ["Giving difficult feedback", "Prepare for a conversation with a colleague whose expectations about feedback differ from yours. Afterwards, reflect on what they took from it and refine your approach."],
       ["Moving a decision forward between headquarters and local teams", "Understand what each group needs and adapt how you communicate and bring people on board."],
-      ["Navigating a career transition", "Clarify your direction in a new role, an international move or a period of change."]
+      ["Finding your footing after an international move", "Clarify your role in a new country and find ways to draw on your experience in a different working culture."]
     ],
-    coachingMethod: "Coaching helps you step back from a situation at work and develop how you respond. Over the course of the programme, we look at the effects of the choices you make in your day-to-day work.",
+    coachingMethod: "In an international team, people can have different expectations about how decisions are made, how feedback is given and how disagreement is expressed. We start with a situation you are facing and look at what is happening. Between sessions, you try a different approach, then we review what changed in your day-to-day work.",
     mentoringExample: "If you held a role abroad, for example, we can use a real job description to practise explaining your responsibilities and results in the language of the interview.",
     topics: {
       positioning: ['Career positioning', 'Identify the roles you want to target and explain the value you bring to them.'],
@@ -953,7 +953,7 @@ const MENTORING = {
     pageTitle: 'Коучинг и карьерное менторство',
     pageIntro: "Вы начинаете руководить международной командой или готовитесь к следующему шагу в карьере? Выберите подходящий для вашей ситуации формат работы.",
     coachingAreas: 'Узнать о коучинге',
-    coachingLabel: 'Профессиональный коучинг',
+    coachingLabel: 'Профессиональный коучинг в международной среде',
     processTitle: 'Как проходит коучинг',
     formatTitle: "Стоимость и формат коучинга",
     title: 'Карьерное менторство',
@@ -990,17 +990,17 @@ const MENTORING = {
     emailOpening: 'Здравствуйте, Юлия!\n\nЯ хочу обсудить с вами следующие встречи по карьерному менторству.',
     emailClosing: 'Подскажите, пожалуйста, возможные даты.\n\nСпасибо!',
     overviewTitle: "Коучинг или карьерное менторство",
-    coachingSummary: "Посмотрите со стороны на сложную ситуацию в управлении или общении и найдите способ действовать по-новому.",
+    coachingSummary: "Освойтесь в роли руководителя мультикультурной команды, адаптируйте стиль общения или уточните свою роль в международной организации.",
     mentoringSummary: "Определите карьерную цель и научитесь убедительно рассказывать о своём опыте на новом рынке труда.",
     mentoringAreas: "Узнать о менторстве",
     coachingTopicsTitle: "С какими ситуациями можно работать",
     coachingTopics: [
       ["Вступление в роль руководителя международной команды", "Прояснить ожидания, договориться об общих принципах работы и найти свой стиль руководства."],
-      ["Сложный разговор с сотрудником", "Подумать, как собеседник может понять вашу обратную связь, подготовиться к разговору и затем скорректировать свой подход."],
+      ["Сложный разговор с сотрудником", "Подготовиться к разговору с сотрудником, который привык получать обратную связь иначе. После разговора разобраться, как он понял ваш посыл, и скорректировать свой подход."],
       ["Согласование решений между головным офисом и местными командами", "Понять ожидания каждой стороны и выстроить общение так, чтобы продвинуть решение."],
-      ["Профессиональные перемены", "Определиться с дальнейшим направлением при смене роли, переезде в другую страну или в период перемен."]
+      ["Адаптация после переезда в другую страну", "Прояснить свою роль и понять, как использовать накопленный опыт в новой рабочей культуре."]
     ],
-    coachingMethod: "Коучинг помогает взглянуть на рабочую ситуацию со стороны и найти новые способы действий. На протяжении программы мы обсуждаем, как ваши решения меняют повседневную работу.",
+    coachingMethod: "В международной команде могут различаться представления о том, как принимать решения, давать обратную связь и выражать несогласие. Мы разбираем конкретную ситуацию из вашей практики. Между встречами вы пробуете действовать по-новому, а затем мы обсуждаем, что изменилось в повседневной работе.",
     mentoringExample: "Например, если вы занимали руководящую должность за рубежом, мы можем взять реальную вакансию и потренироваться рассказывать о ваших обязанностях и результатах на языке предстоящего собеседования.",
     topics: {
       positioning: ['Профессиональное позиционирование', 'Определить целевые должности и сформулировать, чем ваш опыт может быть полезен работодателю.'],
@@ -1274,7 +1274,7 @@ function coachingFees(t, copy) {
       <article class="editorial-fee">
         <h4>${t.pricingSectionPackTitle}</h4>
         <p class="offer-price">${formatPrice(count * COACHING_SESSION_PRICE)}</p>
-        <p class="fee-meta">${copy.programmePeriod} · ${sessionCount(count, copy.coachingCount ?? copy.count)} · ${copy.duration}</p>
+        <p class="fee-meta">${copy.programmePeriod} · ${sessionCount(count, copy.coachingCount ?? copy.count)} · ${copy.duration} · ${formatPrice(COACHING_SESSION_PRICE)} ${copy.perSession}</p>
         <p>${t.pricingSectionPackBody}</p>
         <div class="fee-bottom"><a class="btn btn-secondary" href="${urlFor('contact', 'booking')}">${t.bookingHeroCta} <span aria-hidden="true">↗</span></a></div>
       </article>

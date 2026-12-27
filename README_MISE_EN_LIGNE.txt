@@ -3,11 +3,11 @@ YULIA JACQUES — COACHING ET MENTORAT EN CONTEXTE INTERNATIONAL
 La page d’accueil et la page Accompagnements présentent deux offres
 en français, en anglais et en russe.
 
-• Coaching professionnel : 6 séances de 60 minutes sur 3 mois, à 900 €.
+• Coaching professionnel : 6 séances de 60 minutes sur 3 mois, à 540 € (90 € par séance).
   Les exemples abordent le management d’une équipe multiculturelle,
   la communication interculturelle et les transitions professionnelles.
-• Mentorat de carrière : parcours complet de 5 séances à 800 €
-  (160 € par séance) ou mentorat à la carte à 180 € par séance.
+• Mentorat de carrière : parcours complet de 5 séances à 450 €
+  (90 € par séance) ou mentorat à la carte à 100 € par séance.
   Le panier calcule le total
   et prépare un e-mail avec la sélection à coach@yuliajacques.com.
 • L’appel découverte de 30 minutes via Google Meet est gratuit.
