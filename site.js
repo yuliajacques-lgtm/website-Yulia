@@ -830,14 +830,14 @@ function aboutPage(t,c){return `<div class="multipage-content"><section id="abou
  </div>`}
 const MENTORING = {
   fr: {
-    pageTitle: "Votre évolution professionnelle, au-delà des frontières",
-    pageIntro: "Vous construisez votre carrière en France ou dans un nouveau pays ? Vous traversez une transition professionnelle ou managez une équipe multiculturelle ? Le coaching vous aide à explorer vos choix et à faire évoluer votre manière d’agir. Le mentorat vous apporte des méthodes concrètes et un retour personnalisé pour avancer sur le marché de l’emploi.",
+    pageTitle: "Carrière internationale sans frontières",
+    pageIntro: "Vous construisez votre carrière dans un nouveau pays, traversez une transition professionnelle ou dirigez une équipe multiculturelle ?||Le coaching vous aide à prendre du recul sur votre situation, à trouver vos repères et à faire évoluer vos façons d’agir. Le mentorat vous apporte des outils concrets et des retours personnalisés pour avancer sur le marché de l’emploi.",
     coachingAreas: 'Découvrir le coaching',
     coachingLabel: 'Coaching professionnel en contexte international',
     processTitle: 'Comment se déroule le coaching',
     formatTitle: "Tarif et modalités du coaching",
     title: 'Mentorat de carrière',
-    intro: "Vous développez votre carrière en France ou envisagez un nouveau marché ? En mentorat, je vous propose des méthodes, des exemples et un retour direct pour clarifier votre positionnement, expliquer vos réalisations, développer votre réseau et vous préparer aux entretiens.",
+    intro: "Vous construisez votre carrière en France ou vous vous ouvrez à un nouveau marché de l’emploi ? Le mentorat vous apporte des méthodes concrètes et un retour direct pour affiner votre positionnement, mettre en valeur vos réalisations et préparer vos entretiens.||Vous choisissez les sujets qui répondent à vos besoins du moment : prendre du recul sur votre parcours, développer votre réseau dans un nouveau secteur, préparer votre pitch professionnel ou vous entraîner aux entretiens.",
     fixed: 'Parcours complet',
     perSession: 'par séance',
     total: 'Total',
@@ -869,15 +869,15 @@ const MENTORING = {
     emailOpening: 'Bonjour Yulia,\n\nJe souhaite échanger avec vous à propos de cette sélection de séances de mentorat.',
     emailClosing: 'Pourriez-vous me préciser vos disponibilités ?\n\nMerci,',
     overviewTitle: "Deux façons de vous accompagner",
-    coachingSummary: "Pour prendre vos marques dans une nouvelle culture professionnelle, traverser une transition internationale ou faire évoluer votre communication et votre posture de manager au sein d’équipes multiculturelles.",
-    mentoringSummary: "Pour construire ou relancer votre carrière en France ou à l’international : clarifier votre positionnement, valoriser votre expérience et préparer vos entretiens.",
+    coachingSummary: "Vous souhaitez trouver vos repères dans une nouvelle culture professionnelle, traverser une évolution de carrière ou développer votre communication et votre management au sein d’une équipe multiculturelle.",
+    mentoringSummary: "Vous souhaitez construire ou poursuivre votre carrière en France ou sur un autre marché : définir votre positionnement, valoriser vos réalisations et vous préparer aux entretiens.",
     mentoringAreas: "Découvrir le mentorat",
     coachingTopicsTitle: "Des situations qui peuvent vous concerner",
-    coachingTopics: [["Trouver sa place dans une nouvelle culture professionnelle", "Prendre du recul sur les codes implicites, comprendre ce qui déstabilise et construire ses propres repères après une mobilité internationale."], ["Prendre la direction d’une équipe multiculturelle", "Clarifier votre posture de manager, les attentes de votre équipe et les pratiques de collaboration que vous souhaitez faire évoluer."], ["Communiquer au-delà des différences culturelles", "Préparer un feedback délicat, exprimer un désaccord ou travailler sur un malentendu au sein d’une équipe internationale."], ["Traverser une transition et faire des choix", "Clarifier ce qui compte pour vous, dépasser les hésitations et avancer dans une évolution de carrière ou un changement d’activité."]],
-    coachingMethod: "Évoluer dans un contexte international implique parfois de décoder de nouvelles attentes : comment communiquer, exercer son rôle ou trouver sa place. Que vous preniez vos marques dans un autre pays, assumiez de nouvelles responsabilités de management ou traversiez une transition professionnelle, nous partons des situations que vous vivez aujourd’hui. Par le recul et le questionnement, vous clarifiez vos priorités, repérez les habitudes qui vous freinent et explorez d’autres manières d’agir. Entre les séances, vous les expérimentez sur le terrain, puis nous examinons ce qui évolue et ce qui reste à ajuster.",
+    coachingTopics: [["Trouver sa place dans une nouvelle culture professionnelle", "Comprendre les attentes, identifier ce qui génère de l’incertitude et construire ses propres repères après une installation dans un nouveau pays."], ["Manager une équipe multiculturelle", "Développer votre style de management, mieux comprendre les motivations de chacun et mettre en place des modes de collaboration adaptés."], ["Communiquer au-delà des différences culturelles", "Préparer un retour délicat, exprimer un désaccord ou résoudre un malentendu au sein d’une équipe internationale."], ["Trouver un équilibre entre vie professionnelle et vie personnelle", "Poser des limites, hiérarchiser vos priorités et faire avancer votre activité sans que le travail prenne toute la place."]],
+    coachingMethod: "Évoluer dans un environnement international implique souvent de décrypter de nouvelles attentes : trouver sa place, comprendre les codes de communication d’une équipe et affirmer sa posture au sein d’une organisation. Que vous preniez vos marques dans un nouveau pays, accédiez à des responsabilités managériales ou traversiez une transition professionnelle, le coaching vous aide à clarifier vos priorités, à identifier les réactions qui freinent votre progression et à explorer d’autres façons d’agir. Entre les séances, vous les expérimentez dans votre quotidien professionnel ; nous revenons ensuite sur ce qui a changé et ce qui mérite encore d’être ajusté.",
     mentoringExample: "Vous avez acquis une expérience solide dans un autre pays ? Nous pouvons traduire vos responsabilités et vos résultats en exemples parlants pour un recruteur français ou international, puis les présenter dans la langue de l’entretien.",
     topics: {
-      positioning: ['Positionnement professionnel', 'Définir les postes à cibler et formuler ce que votre expérience peut apporter.'],
+      positioning: ["Positionnement professionnel", "Faire le point sur votre parcours et formuler clairement ce qui fait votre expertise."],
       pitch: ['Pitch professionnel', 'Préparer une présentation courte, la tester à l’oral et l’adapter à votre interlocuteur.'],
       star: ['Réalisations STAR', 'Structurer vos exemples pour mettre en évidence votre contribution et les résultats obtenus.'],
       network: ['Stratégie de réseautage', 'Identifier les personnes à approcher, préparer vos messages et vos premiers échanges.'],
@@ -885,14 +885,14 @@ const MENTORING = {
     }
   },
   en: {
-    pageTitle: "Your professional growth beyond borders",
-    pageIntro: "Building your career in a new country, navigating a professional transition or leading a multicultural team? Coaching helps you explore choices and develop new ways of acting. Mentoring offers practical methods and personalised feedback to help you position yourself and move forward in the job market.",
+    pageTitle: "International career without borders",
+    pageIntro: "Building a career in a new country, navigating professional change or leading a multicultural team?||Coaching helps you make sense of your situation, find your footing and develop new ways of working. Career mentoring provides practical tools and personalised feedback to help you move forward in the job market.",
     coachingAreas: 'Explore coaching',
     coachingLabel: 'Professional coaching in international settings',
     processTitle: 'How coaching works',
     formatTitle: "Coaching fee and format",
     title: 'Career mentoring',
-    intro: "Building your career in France or entering another job market? In mentoring, I share practical methods, examples and direct feedback to help you clarify your positioning, communicate your achievements, build professional connections and prepare for interviews.",
+    intro: "Building your career in France or entering a new job market? In career mentoring, I share practical methods and direct feedback to help you define your positioning, communicate your achievements and prepare effectively for interviews.||You decide where to focus: making sense of your professional experience, building a network in a new field, developing your professional pitch or preparing for an interview.",
     fixed: 'Complete programme',
     perSession: 'per session',
     total: 'Total',
@@ -924,15 +924,15 @@ const MENTORING = {
     emailOpening: 'Hi Yulia,\n\nI’d like to discuss the following career mentoring sessions.',
     emailClosing: 'Could you let me know your availability?\n\nThank you,',
     overviewTitle: "Two ways to support your next step",
-    coachingSummary: "Adjust to a new professional culture, navigate an international career transition, or strengthen the way you communicate and lead in multicultural environments.",
-    mentoringSummary: "Build or rebuild your career in France or another market: sharpen your positioning, communicate your achievements and prepare for interviews.",
+    coachingSummary: "You want to find your footing in a new workplace culture, navigate a career change or strengthen your communication and leadership skills in a multicultural team.",
+    mentoringSummary: "You want to start or advance your career in France or another market: sharpen your professional positioning, communicate your achievements clearly and prepare for job interviews.",
     mentoringAreas: "Explore career mentoring",
     coachingTopicsTitle: "Situations we can work on together",
-    coachingTopics: [["Finding your place in a new work culture", "Explore unfamiliar professional expectations, understand what unsettles you and develop your own approach after an international move."], ["Leading a multicultural team", "Clarify your leadership approach, explore different expectations and develop the ways of working you want to encourage."], ["Communicating across cultural differences", "Prepare difficult feedback, express disagreement or explore misunderstandings within an international team."], ["Navigating a transition and making decisions", "Clarify your priorities, work through hesitation and take your next steps in a career or business transition."]],
-    coachingMethod: "Working across borders often means navigating unfamiliar expectations about communication, leadership and your place in an organisation. Whether you are establishing yourself in a new country, stepping into a management role or navigating a professional transition, we start with the situations you are facing now. Through reflection and thoughtful questioning, you gain perspective, recognise patterns that may be holding you back and explore new ways of responding. Between sessions, you put these approaches into practice, and we review what changes and what still needs adjusting.",
+    coachingTopics: [["Finding your place in a new workplace culture", "Understand expectations, explore what undermines your confidence and develop your own reference points after moving abroad."], ["Leading a multicultural team", "Develop your management style, better understand what motivates others and establish effective ways of working together."], ["Communicating across cultural differences", "Prepare for difficult feedback conversations, express disagreement or work through misunderstandings in an international team."], ["Finding balance between work and personal life", "Set clearer boundaries between work and personal time, identify your priorities and move your business forward without letting work take over your life."]],
+    coachingMethod: "Working internationally often means learning to navigate unfamiliar expectations: how to establish your role, communicate within a team and make your contribution visible. Whether you are settling into a new professional environment, taking on a leadership role or navigating a career transition, coaching helps you clarify what matters, identify patterns that hold you back and explore alternative ways of responding. Between sessions, you put these approaches into practice. We then reflect on what has changed and what still needs adjustment.",
     mentoringExample: "If you gained substantial experience abroad, for example, we can turn your responsibilities and results into examples that make sense to a French or international recruiter, then practise presenting them in the language of the interview.",
     topics: {
-      positioning: ['Career positioning', 'Identify the roles you want to target and explain the value you bring to them.'],
+      positioning: ["Career positioning", "Take stock of your experience and clearly articulate the expertise you bring."],
       pitch: ['Professional pitch', 'Develop a short introduction, practise it out loud and tailor it to your audience.'],
       star: ['Achievements using STAR', 'Structure your examples to show what you did and the results you achieved.'],
       network: ['Networking strategy', 'Identify who to reach out to and prepare your messages and first conversations.'],
@@ -940,14 +940,14 @@ const MENTORING = {
     }
   },
   ru: {
-    pageTitle: "Ваше профессиональное развитие — без границ",
-    pageIntro: "Вы строите карьеру в новой стране, переживаете профессиональные перемены или руководите мультикультурной командой? Коучинг помогает разобраться в выборе и изменить привычные способы действий. Менторство даёт практические инструменты и персональную обратную связь для продвижения на рынке труда.",
+    pageTitle: "Международная карьера без границ",
+    pageIntro: "Вы строите карьеру в новой стране, проходите через профессиональные перемены или руководите мультикультурной командой?||Коучинг помогает разобраться в ситуации, определить свои профессиональные ориентиры и изменить привычные способы действий. Менторство даёт практические инструменты и персональную обратную связь для продвижения на рынке труда.",
     coachingAreas: 'Узнать о коучинге',
     coachingLabel: 'Профессиональный коучинг в международной среде',
     processTitle: 'Как проходит коучинг',
     formatTitle: "Стоимость и формат коучинга",
     title: 'Карьерное менторство',
-    intro: "Вы строите карьеру во Франции или выходите на другой рынок труда? В менторстве я предлагаю практические методы, примеры и прямую обратную связь, чтобы вы могли точнее определить своё позиционирование, показать достижения, развивать профессиональные связи и подготовиться к собеседованиям.",
+    intro: "Вы строите карьеру во Франции или выходите на другой рынок труда? В рамках менторства я предлагаю практические методы и прямую обратную связь, чтобы помочь вам определить своё позиционирование, убедительно представить достижения и подготовиться к собеседованиям.||Вы сами выбираете, на чём хотите сосредоточиться сейчас: осмыслить профессиональный опыт, расширить сеть контактов в новой сфере, подготовить самопрезентацию (питч) или отработать собеседование.",
     fixed: 'Полная программа',
     perSession: 'за встречу',
     total: 'Итого',
@@ -980,15 +980,15 @@ const MENTORING = {
     emailOpening: 'Здравствуйте, Юлия!\n\nЯ хочу обсудить с вами следующие встречи по карьерному менторству.',
     emailClosing: 'Подскажите, пожалуйста, возможные даты.\n\nСпасибо!',
     overviewTitle: "Два формата сопровождения",
-    coachingSummary: "Чтобы освоиться в новой профессиональной культуре, пройти международный карьерный переход или развить навыки общения и управления мультикультурной командой.",
-    mentoringSummary: "Чтобы строить или продолжать карьеру во Франции и на других рынках: уточнить позиционирование, показать свои достижения и подготовиться к собеседованиям.",
+    coachingSummary: "Вы хотите освоиться в новой профессиональной культуре, пройти через изменения в карьере или развить навыки общения и управления мультикультурной командой.",
+    mentoringSummary: "Вы хотите начать или продолжить карьеру во Франции либо выйти на другой рынок труда: определить своё позиционирование, убедительно представить достижения и подготовиться к собеседованиям.",
     mentoringAreas: "Узнать о менторстве",
     coachingTopicsTitle: "С какими ситуациями можно работать",
-    coachingTopics: [["Найти своё место в новой профессиональной культуре", "Разобраться в непривычных ожиданиях, понять, что вызывает неуверенность, и выработать собственные ориентиры после переезда."], ["Руководить мультикультурной командой", "Уточнить свой стиль управления, понять разные ожидания и выстроить подходящие способы совместной работы."], ["Общаться с учётом культурных различий", "Подготовиться к сложной обратной связи, выразить несогласие или разобраться с недопониманием в международной команде."], ["Проходить перемены и принимать решения", "Уточнить приоритеты, разобраться с сомнениями и сделать следующие шаги в карьерных изменениях или развитии своего дела."]],
-    coachingMethod: "Работа в международной среде нередко требует разобраться в новых ожиданиях: как принято общаться, управлять командой и проявлять себя в организации. Если вы осваиваетесь в другой стране, берёте на себя управленческую роль или проходите профессиональный переход, мы начинаем с конкретных ситуаций, с которыми вы сталкиваетесь. В процессе коучинга вы сможете взглянуть на них со стороны, яснее увидеть свои приоритеты, распознать привычные реакции, которые мешают двигаться дальше, и найти новые способы действий. Между встречами вы пробуете их на практике, а затем мы обсуждаем, что изменилось и что ещё стоит скорректировать.",
+    coachingTopics: [["Найти своё место в новой профессиональной культуре", "Разобраться в ожиданиях, понять, что вызывает неуверенность, и выработать собственные ориентиры после переезда."], ["Руководить мультикультурной командой", "Найти свой стиль управления, лучше понять мотивацию других и выстроить подходящие способы совместной работы."], ["Общаться с учётом культурных различий", "Подготовиться к сложной обратной связи, выразить несогласие или разобраться с недопониманием в международной команде."], ["Найти баланс между работой и личной жизнью", "Определить границы между рабочим и личным временем, расставить приоритеты и развивать своё дело, сохраняя время для личной жизни."]],
+    coachingMethod: "Работа в международной среде нередко требует разобраться в новых ожиданиях: какую роль занять, как выстроить общение в команде и проявлять себя в организации. Если вы осваиваетесь в другой стране, берёте на себя управленческую роль или проходите через профессиональные изменения, коучинг поможет вам яснее увидеть свои приоритеты, распознать привычные реакции, которые мешают двигаться дальше, и найти новые способы действий. Между встречами вы пробуете их на практике, а затем мы обсуждаем, что изменилось и что ещё стоит скорректировать.",
     mentoringExample: "Если вы приобрели значительный опыт за рубежом, мы можем подобрать примеры, которые помогут французскому или международному работодателю понять ваш вклад и результаты, а затем отработать их на языке будущего собеседования.",
     topics: {
-      positioning: ['Профессиональное позиционирование', 'Определить целевые должности и сформулировать, чем ваш опыт может быть полезен работодателю.'],
+      positioning: ["Профессиональное позиционирование", "Осмыслить свой опыт и чётко сформулировать, в чём заключается ваша экспертность."],
       pitch: ['Самопрезентация', 'Подготовить короткий рассказ о себе, проговорить его вслух и адаптировать под собеседника.'],
       star: ['Достижения по методу STAR', 'Выстроить примеры так, чтобы были понятны ваш личный вклад и полученные результаты.'],
       network: ['Профессиональные связи', 'Определить, с кем стоит связаться, подготовить сообщения и вопросы для первых разговоров.'],
@@ -1026,7 +1026,7 @@ function mentoringSection(copy) {
   return `<section class="mentoring" id="mentorat" aria-labelledby="mentoring-title">
     <div class="mentoring-heading">
       <h2 id="mentoring-title">${copy.title}</h2>
-      <p>${copy.intro}</p>
+      ${copy.intro.split("||").map(p => `<p>${p}</p>`).join("")}
       <p>${copy.mentoringExample}</p>
     </div>
     <div class="mentoring-plans">
@@ -1214,7 +1214,7 @@ function coachingPage(t, c) {
   return `<div class="multipage-content editorial-coaching">
     <section class="coaching-intro" id="offers"><div class="wrap coaching-intro-grid">
       <div><h1>${copy.pageTitle}</h1><div class="coaching-intro-rule"></div></div>
-      <div class="coaching-intro-aside"><p>${copy.pageIntro}</p><p class="coaching-language-notice">${c.langCoachingNote}</p></div>
+      <div class="coaching-intro-aside">${copy.pageIntro.split("||").map(p => `<p>${p}</p>`).join("")}<p class="coaching-language-notice">${c.langCoachingNote}</p></div>
     </div></section>
     ${offerOverview(copy)}
     <section id="areas" class="coaching-offers coaching-specialty" aria-labelledby="coaching-specialty-title">
