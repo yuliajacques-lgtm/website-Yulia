@@ -20,3 +20,11 @@ Repository: https://github.com/yuliajacques-lgtm/website-Yulia
 4. Commit, wait for a successful Pages deployment and refresh the browser.
 
 The deployment has NOT been made by ChatGPT.
+
+
+29/12/2026 — Заголовки RU:
+- Главная: Карьера и лидерство в международной среде
+- Услуги: Коучинг и карьерное менторство
+- Раздел коучинга (включая карточку): Коучинг для карьеры и лидерства
+Французская и английская версии, остальные тексты, тарифы, корзина не менялись.
+Изменения не опубликованы на GitHub Pages автоматически.
